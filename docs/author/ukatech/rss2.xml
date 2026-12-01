@@ -6,13 +6,22 @@
 <description>GitHubで公開されている伺か関連アプリの更新情報を一覧表示する</description>
 <atom:link href="https://nikolat.github.io/sirefaso/author/ukatech/rss2.xml" rel="self" type="application/rss+xml" />
 <item>
+    <title>ssp-i18n</title>
+    <link>https://github.com/ukatech/ssp-i18n</link>
+    <description>ssp language resource</description>
+    <category>i18n</category>
+    <dc:creator>ukatech</dc:creator>
+    <guid isPermaLink="false">ukatech/ssp-i18n</guid>
+    <pubDate>Tue, 01 Dec 2026 13:51:30 +0900</pubDate>
+</item>
+<item>
     <title>ukadoc-ssp</title>
     <link>https://github.com/ukatech/ukadoc-ssp</link>
     <description>SSP Help</description>
     <category>spec</category>
     <dc:creator>ukatech</dc:creator>
     <guid isPermaLink="false">ukatech/ukadoc-ssp</guid>
-    <pubDate>Mon, 30 Nov 2026 13:01:54 +0900</pubDate>
+    <pubDate>Tue, 01 Dec 2026 10:55:54 +0900</pubDate>
 </item>
 <item>
     <title>ukadoc-spec</title>
@@ -22,15 +31,6 @@
     <dc:creator>ukatech</dc:creator>
     <guid isPermaLink="false">ukatech/ukadoc-spec</guid>
     <pubDate>Mon, 30 Nov 2026 13:01:51 +0900</pubDate>
-</item>
-<item>
-    <title>ssp-i18n</title>
-    <link>https://github.com/ukatech/ssp-i18n</link>
-    <description>ssp language resource</description>
-    <category>i18n</category>
-    <dc:creator>ukatech</dc:creator>
-    <guid isPermaLink="false">ukatech/ssp-i18n</guid>
-    <pubDate>Thu, 26 Nov 2026 16:21:46 +0900</pubDate>
 </item>
 <item>
     <title>ukagaka-developer</title>
