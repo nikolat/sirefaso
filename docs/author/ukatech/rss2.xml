@@ -6,6 +6,15 @@
 <description>GitHubで公開されている伺か関連アプリの更新情報を一覧表示する</description>
 <atom:link href="https://nikolat.github.io/sirefaso/author/ukatech/rss2.xml" rel="self" type="application/rss+xml" />
 <item>
+    <title>ukagaka-developer</title>
+    <link>https://github.com/ukatech/ukagaka-developer</link>
+    <description>伺か開発スキル for coding agent</description>
+    <category>tool</category>
+    <dc:creator>ukatech</dc:creator>
+    <guid isPermaLink="false">ukatech/ukagaka-developer</guid>
+    <pubDate>Thu, 03 Dec 2026 19:50:02 +0900</pubDate>
+</item>
+<item>
     <title>ssp-i18n</title>
     <link>https://github.com/ukatech/ssp-i18n</link>
     <description>ssp language resource</description>
@@ -31,15 +40,6 @@
     <dc:creator>ukatech</dc:creator>
     <guid isPermaLink="false">ukatech/ukadoc-spec</guid>
     <pubDate>Mon, 30 Nov 2026 13:01:51 +0900</pubDate>
-</item>
-<item>
-    <title>ukagaka-developer</title>
-    <link>https://github.com/ukatech/ukagaka-developer</link>
-    <description>伺か開発スキル for coding agent</description>
-    <category>tool</category>
-    <dc:creator>ukatech</dc:creator>
-    <guid isPermaLink="false">ukatech/ukagaka-developer</guid>
-    <pubDate>Wed, 25 Nov 2026 17:21:40 +0900</pubDate>
 </item>
 <item>
     <title>kawari</title>

@@ -6,6 +6,33 @@
 <description>GitHubで公開されている伺か関連アプリの更新情報を一覧表示する</description>
 <atom:link href="https://nikolat.github.io/sirefaso/author/YAYA-shiori/rss2.xml" rel="self" type="application/rss+xml" />
 <item>
+    <title>shiories</title>
+    <link>https://github.com/YAYA-shiori/shiories</link>
+    <description>SHIORIES</description>
+    <category>ghost</category>
+    <dc:creator>YAYA-shiori</dc:creator>
+    <guid isPermaLink="false">YAYA-shiori/shiories</guid>
+    <pubDate>Thu, 03 Dec 2026 17:03:01 +0900</pubDate>
+</item>
+<item>
+    <title>_the_hand_</title>
+    <link>https://github.com/YAYA-shiori/_the_hand_</link>
+    <description>嫌ゴ「The Hand」Phase &#34;xxxx&#34;</description>
+    <category>ghost</category>
+    <dc:creator>YAYA-shiori</dc:creator>
+    <guid isPermaLink="false">YAYA-shiori/_the_hand_</guid>
+    <pubDate>Thu, 03 Dec 2026 17:03:06 +0900</pubDate>
+</item>
+<item>
+    <title>flele_aya</title>
+    <link>https://github.com/YAYA-shiori/flele_aya</link>
+    <description>FLELE v1+ (V2機能一部取り込み)</description>
+    <category>ghost</category>
+    <dc:creator>YAYA-shiori</dc:creator>
+    <guid isPermaLink="false">YAYA-shiori/flele_aya</guid>
+    <pubDate>Thu, 03 Dec 2026 17:02:44 +0900</pubDate>
+</item>
+<item>
     <title>yaya-docs</title>
     <link>https://github.com/YAYA-shiori/yaya-docs</link>
     <description>Markdown形式のYAYAドキュメント（現在こちらが最新）</description>
@@ -22,33 +49,6 @@
     <dc:creator>YAYA-shiori</dc:creator>
     <guid isPermaLink="false">YAYA-shiori/yaya-shiori</guid>
     <pubDate>Sat, 21 Nov 2026 18:23:34 +0900</pubDate>
-</item>
-<item>
-    <title>_the_hand_</title>
-    <link>https://github.com/YAYA-shiori/_the_hand_</link>
-    <description>嫌ゴ「The Hand」Phase &#34;xxxx&#34;</description>
-    <category>ghost</category>
-    <dc:creator>YAYA-shiori</dc:creator>
-    <guid isPermaLink="false">YAYA-shiori/_the_hand_</guid>
-    <pubDate>Wed, 18 Nov 2026 15:30:53 +0900</pubDate>
-</item>
-<item>
-    <title>shiories</title>
-    <link>https://github.com/YAYA-shiori/shiories</link>
-    <description>SHIORIES</description>
-    <category>ghost</category>
-    <dc:creator>YAYA-shiori</dc:creator>
-    <guid isPermaLink="false">YAYA-shiori/shiories</guid>
-    <pubDate>Wed, 18 Nov 2026 15:24:32 +0900</pubDate>
-</item>
-<item>
-    <title>flele_aya</title>
-    <link>https://github.com/YAYA-shiori/flele_aya</link>
-    <description>FLELE v1+ (V2機能一部取り込み)</description>
-    <category>ghost</category>
-    <dc:creator>YAYA-shiori</dc:creator>
-    <guid isPermaLink="false">YAYA-shiori/flele_aya</guid>
-    <pubDate>Wed, 18 Nov 2026 15:25:19 +0900</pubDate>
 </item>
 <item>
     <title>yaya-as-saori</title>

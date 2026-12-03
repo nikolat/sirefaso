@@ -12,12 +12,34 @@
             "content_text": "",
             "summary": "ぽにゃづまなのです。",
             "date_published": "2016-01-04T21:22:40Z",
-            "date_modified": "2026-11-26T23:47:35Z",
+            "date_modified": "2026-12-03T08:06:46Z",
             "authors": [
                 {
                     "name": "ponapalt",
                     "url": "https://github.com/ponapalt",
                     "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ]
+        },
+        {
+            "id": "YAYA-shiori/shiories",
+            "url": "https://github.com/YAYA-shiori/shiories",
+            "title": "shiories",
+            "content_text": "",
+            "summary": "SHIORIES",
+            "date_published": "2026-11-01T05:59:51Z",
+            "date_modified": "2026-12-03T08:03:01Z",
+            "authors": [
+                {
+                    "name": "YAYA-shiori",
+                    "url": "https://github.com/YAYA-shiori",
+                    "avatar": "https://avatars.githubusercontent.com/u/111350830?v=4"
                 }
             ],
             "tags": [
@@ -34,7 +56,7 @@
             "content_text": "",
             "summary": "",
             "date_published": "2026-09-19T08:39:56Z",
-            "date_modified": "2026-11-21T11:20:04Z",
+            "date_modified": "2026-12-03T08:02:53Z",
             "authors": [
                 {
                     "name": "ponapalt",
@@ -56,7 +78,7 @@
             "content_text": "",
             "summary": "嫌ゴ「The Hand」Phase \"xxxx\"",
             "date_published": "2026-02-23T08:22:16Z",
-            "date_modified": "2026-11-18T06:30:53Z",
+            "date_modified": "2026-12-03T08:03:06Z",
             "authors": [
                 {
                     "name": "YAYA-shiori",
@@ -72,18 +94,18 @@
             ]
         },
         {
-            "id": "YAYA-shiori/shiories",
-            "url": "https://github.com/YAYA-shiori/shiories",
-            "title": "shiories",
+            "id": "ponapalt/bonsyou",
+            "url": "https://github.com/ponapalt/bonsyou",
+            "title": "bonsyou",
             "content_text": "",
-            "summary": "SHIORIES",
-            "date_published": "2026-11-01T05:59:51Z",
-            "date_modified": "2026-11-18T06:24:32Z",
+            "summary": "",
+            "date_published": "2026-12-02T22:59:40Z",
+            "date_modified": "2026-12-03T08:03:01Z",
             "authors": [
                 {
-                    "name": "YAYA-shiori",
-                    "url": "https://github.com/YAYA-shiori",
-                    "avatar": "https://avatars.githubusercontent.com/u/111350830?v=4"
+                    "name": "ponapalt",
+                    "url": "https://github.com/ponapalt",
+                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
                 }
             ],
             "tags": [
@@ -100,12 +122,34 @@
             "content_text": "",
             "summary": "FLELE v1+ (V2機能一部取り込み)",
             "date_published": "2026-03-30T20:00:06Z",
-            "date_modified": "2026-11-18T06:25:19Z",
+            "date_modified": "2026-12-03T08:02:44Z",
             "authors": [
                 {
                     "name": "YAYA-shiori",
                     "url": "https://github.com/YAYA-shiori",
                     "avatar": "https://avatars.githubusercontent.com/u/111350830?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ]
+        },
+        {
+            "id": "syobocat/ukagaka_zig_demo",
+            "url": "https://github.com/syobocat/ukagaka_zig_demo",
+            "title": "ukagaka_zig_demo",
+            "content_text": "",
+            "summary": "Zig製のデモゴーストです。",
+            "date_published": "2026-09-20T03:24:46Z",
+            "date_modified": "2026-12-03T07:53:39Z",
+            "authors": [
+                {
+                    "name": "syobocat",
+                    "url": "https://github.com/syobocat",
+                    "avatar": "https://avatars.githubusercontent.com/u/46315199?v=4"
                 }
             ],
             "tags": [
@@ -283,28 +327,6 @@
                     "name": "lost-nd-xxx",
                     "url": "https://github.com/lost-nd-xxx",
                     "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "sosiremi",
-                "ukagaka",
-                "ukagaka-ghost"
-            ]
-        },
-        {
-            "id": "syobocat/ukagaka_zig_demo",
-            "url": "https://github.com/syobocat/ukagaka_zig_demo",
-            "title": "ukagaka_zig_demo",
-            "content_text": "",
-            "summary": "Zig製のデモゴーストです。",
-            "date_published": "2026-09-20T03:24:46Z",
-            "date_modified": "2026-10-26T09:39:47Z",
-            "authors": [
-                {
-                    "name": "syobocat",
-                    "url": "https://github.com/syobocat",
-                    "avatar": "https://avatars.githubusercontent.com/u/46315199?v=4"
                 }
             ],
             "tags": [
