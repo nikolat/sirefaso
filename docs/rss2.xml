@@ -12,7 +12,16 @@
     <category>baseware</category>
     <dc:creator>nanaisisi</dc:creator>
     <guid isPermaLink="false">nanaisisi/nanai-android-mascot</guid>
-    <pubDate>Sat, 05 Dec 2026 02:45:51 +0900</pubDate>
+    <pubDate>Sat, 05 Dec 2026 09:11:26 +0900</pubDate>
+</item>
+<item>
+    <title>ukadoc-spec</title>
+    <link>https://github.com/ukatech/ukadoc-spec</link>
+    <description>Ukagaka Spec Repo</description>
+    <category>spec</category>
+    <dc:creator>ukatech</dc:creator>
+    <guid isPermaLink="false">ukatech/ukadoc-spec</guid>
+    <pubDate>Sat, 05 Dec 2026 03:26:24 +0900</pubDate>
 </item>
 <item>
     <title>areka</title>
@@ -121,15 +130,6 @@
     <dc:creator>ukatech</dc:creator>
     <guid isPermaLink="false">ukatech/ukadoc-ssp</guid>
     <pubDate>Tue, 01 Dec 2026 10:55:54 +0900</pubDate>
-</item>
-<item>
-    <title>ukadoc-spec</title>
-    <link>https://github.com/ukatech/ukadoc-spec</link>
-    <description>Ukagaka Spec Repo</description>
-    <category>spec</category>
-    <dc:creator>ukatech</dc:creator>
-    <guid isPermaLink="false">ukatech/ukadoc-spec</guid>
-    <pubDate>Mon, 30 Nov 2026 13:01:51 +0900</pubDate>
 </item>
 <item>
     <title>ninixw</title>
