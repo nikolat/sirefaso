@@ -6,13 +6,40 @@
 <description>GitHubで公開されている伺か関連アプリの更新情報を一覧表示する</description>
 <atom:link href="https://nikolat.github.io/sirefaso/rss2.xml" rel="self" type="application/rss+xml" />
 <item>
+    <title>yaya-shiori</title>
+    <link>https://github.com/YAYA-shiori/yaya-shiori</link>
+    <description>Yet Another AYA</description>
+    <category>shiori</category>
+    <dc:creator>YAYA-shiori</dc:creator>
+    <guid isPermaLink="false">YAYA-shiori/yaya-shiori</guid>
+    <pubDate>Sun, 06 Dec 2026 00:15:57 +0900</pubDate>
+</item>
+<item>
     <title>ninixw</title>
     <link>https://github.com/Tatakinov/ninixw</link>
     <description>An ukagaka baseware inspired by ninix-kagari</description>
     <category>baseware</category>
     <dc:creator>Tatakinov</dc:creator>
     <guid isPermaLink="false">Tatakinov/ninixw</guid>
-    <pubDate>Sat, 05 Dec 2026 16:11:09 +0900</pubDate>
+    <pubDate>Sat, 05 Dec 2026 21:54:35 +0900</pubDate>
+</item>
+<item>
+    <title>pasta</title>
+    <link>https://github.com/ekicyou/pasta</link>
+    <description>Memories of pasta twine together—now and then a knot, yet always a delight.</description>
+    <category>shiori</category>
+    <dc:creator>ekicyou</dc:creator>
+    <guid isPermaLink="false">ekicyou/pasta</guid>
+    <pubDate>Sat, 05 Dec 2026 19:36:11 +0900</pubDate>
+</item>
+<item>
+    <title>claudia</title>
+    <link>https://github.com/ponapalt/claudia</link>
+    <description></description>
+    <category>ghost</category>
+    <dc:creator>ponapalt</dc:creator>
+    <guid isPermaLink="false">ponapalt/claudia</guid>
+    <pubDate>Sat, 05 Dec 2026 18:12:45 +0900</pubDate>
 </item>
 <item>
     <title>areka</title>
@@ -22,24 +49,6 @@
     <dc:creator>ekicyou</dc:creator>
     <guid isPermaLink="false">ekicyou/areka</guid>
     <pubDate>Sat, 05 Dec 2026 14:29:15 +0900</pubDate>
-</item>
-<item>
-    <title>yaya-shiori</title>
-    <link>https://github.com/YAYA-shiori/yaya-shiori</link>
-    <description>Yet Another AYA</description>
-    <category>shiori</category>
-    <dc:creator>YAYA-shiori</dc:creator>
-    <guid isPermaLink="false">YAYA-shiori/yaya-shiori</guid>
-    <pubDate>Sat, 05 Dec 2026 14:25:31 +0900</pubDate>
-</item>
-<item>
-    <title>pasta</title>
-    <link>https://github.com/ekicyou/pasta</link>
-    <description>Memories of pasta twine together—now and then a knot, yet always a delight.</description>
-    <category>shiori</category>
-    <dc:creator>ekicyou</dc:creator>
-    <guid isPermaLink="false">ekicyou/pasta</guid>
-    <pubDate>Sat, 05 Dec 2026 10:27:43 +0900</pubDate>
 </item>
 <item>
     <title>nanai-android-mascot</title>
@@ -85,15 +94,6 @@
     <dc:creator>YAYA-shiori</dc:creator>
     <guid isPermaLink="false">YAYA-shiori/shiories</guid>
     <pubDate>Thu, 03 Dec 2026 17:03:01 +0900</pubDate>
-</item>
-<item>
-    <title>claudia</title>
-    <link>https://github.com/ponapalt/claudia</link>
-    <description></description>
-    <category>ghost</category>
-    <dc:creator>ponapalt</dc:creator>
-    <guid isPermaLink="false">ponapalt/claudia</guid>
-    <pubDate>Sat, 05 Dec 2026 18:12:45 +0900</pubDate>
 </item>
 <item>
     <title>_the_hand_</title>
@@ -265,15 +265,6 @@
     <dc:creator>ukagaka-irono</dc:creator>
     <guid isPermaLink="false">ukagaka-irono/pono-droid</guid>
     <pubDate>Fri, 20 Nov 2026 20:31:28 +0900</pubDate>
-</item>
-<item>
-    <title>tama-v6</title>
-    <link>https://github.com/ukagaka-irono/tama-v6</link>
-    <description>Tama - YAYAv6 Console</description>
-    <category>tool</category>
-    <dc:creator>ukagaka-irono</dc:creator>
-    <guid isPermaLink="false">ukagaka-irono/tama-v6</guid>
-    <pubDate>Wed, 04 Nov 2026 00:41:27 +0900</pubDate>
 </item>
 <item>
     <title>yaya-as-saori</title>
