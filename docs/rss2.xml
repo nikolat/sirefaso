@@ -6,13 +6,49 @@
 <description>GitHubで公開されている伺か関連アプリの更新情報を一覧表示する</description>
 <atom:link href="https://nikolat.github.io/sirefaso/rss2.xml" rel="self" type="application/rss+xml" />
 <item>
+    <title>ninixw</title>
+    <link>https://github.com/Tatakinov/ninixw</link>
+    <description>An ukagaka baseware inspired by ninix-kagari</description>
+    <category>baseware</category>
+    <dc:creator>Tatakinov</dc:creator>
+    <guid isPermaLink="false">Tatakinov/ninixw</guid>
+    <pubDate>Sat, 05 Dec 2026 16:11:09 +0900</pubDate>
+</item>
+<item>
+    <title>areka</title>
+    <link>https://github.com/ekicyou/areka</link>
+    <description>That the one?</description>
+    <category>baseware</category>
+    <dc:creator>ekicyou</dc:creator>
+    <guid isPermaLink="false">ekicyou/areka</guid>
+    <pubDate>Sat, 05 Dec 2026 14:29:15 +0900</pubDate>
+</item>
+<item>
+    <title>yaya-shiori</title>
+    <link>https://github.com/YAYA-shiori/yaya-shiori</link>
+    <description>Yet Another AYA</description>
+    <category>shiori</category>
+    <dc:creator>YAYA-shiori</dc:creator>
+    <guid isPermaLink="false">YAYA-shiori/yaya-shiori</guid>
+    <pubDate>Sat, 05 Dec 2026 14:25:31 +0900</pubDate>
+</item>
+<item>
+    <title>pasta</title>
+    <link>https://github.com/ekicyou/pasta</link>
+    <description>Memories of pasta twine together—now and then a knot, yet always a delight.</description>
+    <category>shiori</category>
+    <dc:creator>ekicyou</dc:creator>
+    <guid isPermaLink="false">ekicyou/pasta</guid>
+    <pubDate>Sat, 05 Dec 2026 10:27:43 +0900</pubDate>
+</item>
+<item>
     <title>nanai-android-mascot</title>
     <link>https://github.com/nanaisisi/nanai-android-mascot</link>
     <description>for android app. None completion. </description>
     <category>baseware</category>
     <dc:creator>nanaisisi</dc:creator>
     <guid isPermaLink="false">nanaisisi/nanai-android-mascot</guid>
-    <pubDate>Sat, 05 Dec 2026 09:11:26 +0900</pubDate>
+    <pubDate>Sat, 05 Dec 2026 16:00:27 +0900</pubDate>
 </item>
 <item>
     <title>ukadoc-spec</title>
@@ -22,24 +58,6 @@
     <dc:creator>ukatech</dc:creator>
     <guid isPermaLink="false">ukatech/ukadoc-spec</guid>
     <pubDate>Sat, 05 Dec 2026 03:26:24 +0900</pubDate>
-</item>
-<item>
-    <title>areka</title>
-    <link>https://github.com/ekicyou/areka</link>
-    <description>That the one?</description>
-    <category>baseware</category>
-    <dc:creator>ekicyou</dc:creator>
-    <guid isPermaLink="false">ekicyou/areka</guid>
-    <pubDate>Sat, 05 Dec 2026 01:14:45 +0900</pubDate>
-</item>
-<item>
-    <title>pasta</title>
-    <link>https://github.com/ekicyou/pasta</link>
-    <description>Memories of pasta twine together—now and then a knot, yet always a delight.</description>
-    <category>shiori</category>
-    <dc:creator>ekicyou</dc:creator>
-    <guid isPermaLink="false">ekicyou/pasta</guid>
-    <pubDate>Fri, 04 Dec 2026 21:27:18 +0900</pubDate>
 </item>
 <item>
     <title>ukagaka-developer</title>
@@ -75,7 +93,7 @@
     <category>ghost</category>
     <dc:creator>ponapalt</dc:creator>
     <guid isPermaLink="false">ponapalt/claudia</guid>
-    <pubDate>Thu, 03 Dec 2026 17:02:53 +0900</pubDate>
+    <pubDate>Sat, 05 Dec 2026 18:12:45 +0900</pubDate>
 </item>
 <item>
     <title>_the_hand_</title>
@@ -132,15 +150,6 @@
     <pubDate>Tue, 01 Dec 2026 10:55:54 +0900</pubDate>
 </item>
 <item>
-    <title>ninixw</title>
-    <link>https://github.com/Tatakinov/ninixw</link>
-    <description>An ukagaka baseware inspired by ninix-kagari</description>
-    <category>baseware</category>
-    <dc:creator>Tatakinov</dc:creator>
-    <guid isPermaLink="false">Tatakinov/ninixw</guid>
-    <pubDate>Thu, 26 Nov 2026 21:23:34 +0900</pubDate>
-</item>
-<item>
     <title>kawari</title>
     <link>https://github.com/ukatech/kawari</link>
     <description>pseudo AI module for SHIORI/2.x or SHIORI/3.0 protcol</description>
@@ -166,15 +175,6 @@
     <dc:creator>YAYA-shiori</dc:creator>
     <guid isPermaLink="false">YAYA-shiori/yaya-docs</guid>
     <pubDate>Sat, 21 Nov 2026 18:58:30 +0900</pubDate>
-</item>
-<item>
-    <title>yaya-shiori</title>
-    <link>https://github.com/YAYA-shiori/yaya-shiori</link>
-    <description>Yet Another AYA</description>
-    <category>shiori</category>
-    <dc:creator>YAYA-shiori</dc:creator>
-    <guid isPermaLink="false">YAYA-shiori/yaya-shiori</guid>
-    <pubDate>Sat, 21 Nov 2026 18:23:34 +0900</pubDate>
 </item>
 <item>
     <title>satoriya-shiori</title>

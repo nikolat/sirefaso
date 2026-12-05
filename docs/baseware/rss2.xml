@@ -6,13 +6,13 @@
 <description>GitHubで公開されている伺か関連アプリの更新情報を一覧表示する</description>
 <atom:link href="https://nikolat.github.io/sirefaso/baseware/rss2.xml" rel="self" type="application/rss+xml" />
 <item>
-    <title>nanai-android-mascot</title>
-    <link>https://github.com/nanaisisi/nanai-android-mascot</link>
-    <description>for android app. None completion. </description>
+    <title>ninixw</title>
+    <link>https://github.com/Tatakinov/ninixw</link>
+    <description>An ukagaka baseware inspired by ninix-kagari</description>
     <category>baseware</category>
-    <dc:creator>nanaisisi</dc:creator>
-    <guid isPermaLink="false">nanaisisi/nanai-android-mascot</guid>
-    <pubDate>Sat, 05 Dec 2026 09:11:26 +0900</pubDate>
+    <dc:creator>Tatakinov</dc:creator>
+    <guid isPermaLink="false">Tatakinov/ninixw</guid>
+    <pubDate>Sat, 05 Dec 2026 16:11:09 +0900</pubDate>
 </item>
 <item>
     <title>areka</title>
@@ -21,16 +21,16 @@
     <category>baseware</category>
     <dc:creator>ekicyou</dc:creator>
     <guid isPermaLink="false">ekicyou/areka</guid>
-    <pubDate>Sat, 05 Dec 2026 01:14:45 +0900</pubDate>
+    <pubDate>Sat, 05 Dec 2026 14:29:15 +0900</pubDate>
 </item>
 <item>
-    <title>ninixw</title>
-    <link>https://github.com/Tatakinov/ninixw</link>
-    <description>An ukagaka baseware inspired by ninix-kagari</description>
+    <title>nanai-android-mascot</title>
+    <link>https://github.com/nanaisisi/nanai-android-mascot</link>
+    <description>for android app. None completion. </description>
     <category>baseware</category>
-    <dc:creator>Tatakinov</dc:creator>
-    <guid isPermaLink="false">Tatakinov/ninixw</guid>
-    <pubDate>Thu, 26 Nov 2026 21:23:34 +0900</pubDate>
+    <dc:creator>nanaisisi</dc:creator>
+    <guid isPermaLink="false">nanaisisi/nanai-android-mascot</guid>
+    <pubDate>Sat, 05 Dec 2026 16:00:27 +0900</pubDate>
 </item>
 <item>
     <title>Utatane</title>
