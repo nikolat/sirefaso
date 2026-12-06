@@ -6,22 +6,58 @@
 <description>GitHubで公開されている伺か関連アプリの更新情報を一覧表示する</description>
 <atom:link href="https://nikolat.github.io/sirefaso/rss2.xml" rel="self" type="application/rss+xml" />
 <item>
-    <title>yaya-shiori</title>
-    <link>https://github.com/YAYA-shiori/yaya-shiori</link>
-    <description>Yet Another AYA</description>
-    <category>shiori</category>
-    <dc:creator>YAYA-shiori</dc:creator>
-    <guid isPermaLink="false">YAYA-shiori/yaya-shiori</guid>
-    <pubDate>Sun, 06 Dec 2026 00:15:57 +0900</pubDate>
+    <title>jong-whanwhan</title>
+    <link>https://github.com/nikolat/jong-whanwhan</link>
+    <description>麻雀クライアントゴースト</description>
+    <category>ghost</category>
+    <dc:creator>nikolat</dc:creator>
+    <guid isPermaLink="false">nikolat/jong-whanwhan</guid>
+    <pubDate>Sun, 06 Dec 2026 16:51:29 +0900</pubDate>
 </item>
 <item>
-    <title>ninixw</title>
-    <link>https://github.com/Tatakinov/ninixw</link>
-    <description>An ukagaka baseware inspired by ninix-kagari</description>
-    <category>baseware</category>
-    <dc:creator>Tatakinov</dc:creator>
-    <guid isPermaLink="false">Tatakinov/ninixw</guid>
-    <pubDate>Sat, 05 Dec 2026 21:54:35 +0900</pubDate>
+    <title>jong-chunchun</title>
+    <link>https://github.com/nikolat/jong-chunchun</link>
+    <description>麻雀クライアントゴースト</description>
+    <category>ghost</category>
+    <dc:creator>nikolat</dc:creator>
+    <guid isPermaLink="false">nikolat/jong-chunchun</guid>
+    <pubDate>Sun, 06 Dec 2026 16:51:15 +0900</pubDate>
+</item>
+<item>
+    <title>jong-rinrin</title>
+    <link>https://github.com/nikolat/jong-rinrin</link>
+    <description>麻雀クライアントゴースト</description>
+    <category>ghost</category>
+    <dc:creator>nikolat</dc:creator>
+    <guid isPermaLink="false">nikolat/jong-rinrin</guid>
+    <pubDate>Sun, 06 Dec 2026 16:51:07 +0900</pubDate>
+</item>
+<item>
+    <title>jong-bari</title>
+    <link>https://github.com/nikolat/jong-bari</link>
+    <description>麻雀サーバーゴースト</description>
+    <category>ghost</category>
+    <dc:creator>nikolat</dc:creator>
+    <guid isPermaLink="false">nikolat/jong-bari</guid>
+    <pubDate>Sun, 06 Dec 2026 16:50:54 +0900</pubDate>
+</item>
+<item>
+    <title>ukagaka-developer</title>
+    <link>https://github.com/ukatech/ukagaka-developer</link>
+    <description>伺か開発スキル for coding agent</description>
+    <category>tool</category>
+    <dc:creator>ukatech</dc:creator>
+    <guid isPermaLink="false">ukatech/ukagaka-developer</guid>
+    <pubDate>Sun, 06 Dec 2026 16:40:02 +0900</pubDate>
+</item>
+<item>
+    <title>ukadoc-spec</title>
+    <link>https://github.com/ukatech/ukadoc-spec</link>
+    <description>Ukagaka Spec Repo</description>
+    <category>spec</category>
+    <dc:creator>ukatech</dc:creator>
+    <guid isPermaLink="false">ukatech/ukadoc-spec</guid>
+    <pubDate>Sun, 06 Dec 2026 15:37:58 +0900</pubDate>
 </item>
 <item>
     <title>pasta</title>
@@ -30,7 +66,34 @@
     <category>shiori</category>
     <dc:creator>ekicyou</dc:creator>
     <guid isPermaLink="false">ekicyou/pasta</guid>
-    <pubDate>Sat, 05 Dec 2026 19:36:11 +0900</pubDate>
+    <pubDate>Sun, 06 Dec 2026 15:03:09 +0900</pubDate>
+</item>
+<item>
+    <title>areka</title>
+    <link>https://github.com/ekicyou/areka</link>
+    <description>That the one?</description>
+    <category>baseware</category>
+    <dc:creator>ekicyou</dc:creator>
+    <guid isPermaLink="false">ekicyou/areka</guid>
+    <pubDate>Sun, 06 Dec 2026 14:58:50 +0900</pubDate>
+</item>
+<item>
+    <title>ninixw</title>
+    <link>https://github.com/Tatakinov/ninixw</link>
+    <description>An ukagaka baseware inspired by ninix-kagari</description>
+    <category>baseware</category>
+    <dc:creator>Tatakinov</dc:creator>
+    <guid isPermaLink="false">Tatakinov/ninixw</guid>
+    <pubDate>Sun, 06 Dec 2026 11:16:07 +0900</pubDate>
+</item>
+<item>
+    <title>yaya-shiori</title>
+    <link>https://github.com/YAYA-shiori/yaya-shiori</link>
+    <description>Yet Another AYA</description>
+    <category>shiori</category>
+    <dc:creator>YAYA-shiori</dc:creator>
+    <guid isPermaLink="false">YAYA-shiori/yaya-shiori</guid>
+    <pubDate>Sun, 06 Dec 2026 00:15:57 +0900</pubDate>
 </item>
 <item>
     <title>claudia</title>
@@ -42,40 +105,13 @@
     <pubDate>Sat, 05 Dec 2026 18:12:45 +0900</pubDate>
 </item>
 <item>
-    <title>areka</title>
-    <link>https://github.com/ekicyou/areka</link>
-    <description>That the one?</description>
-    <category>baseware</category>
-    <dc:creator>ekicyou</dc:creator>
-    <guid isPermaLink="false">ekicyou/areka</guid>
-    <pubDate>Sat, 05 Dec 2026 14:29:15 +0900</pubDate>
-</item>
-<item>
     <title>nanai-android-mascot</title>
     <link>https://github.com/nanaisisi/nanai-android-mascot</link>
     <description>for android app. None completion. </description>
     <category>baseware</category>
     <dc:creator>nanaisisi</dc:creator>
     <guid isPermaLink="false">nanaisisi/nanai-android-mascot</guid>
-    <pubDate>Sat, 05 Dec 2026 16:00:27 +0900</pubDate>
-</item>
-<item>
-    <title>ukadoc-spec</title>
-    <link>https://github.com/ukatech/ukadoc-spec</link>
-    <description>Ukagaka Spec Repo</description>
-    <category>spec</category>
-    <dc:creator>ukatech</dc:creator>
-    <guid isPermaLink="false">ukatech/ukadoc-spec</guid>
-    <pubDate>Sat, 05 Dec 2026 03:26:24 +0900</pubDate>
-</item>
-<item>
-    <title>ukagaka-developer</title>
-    <link>https://github.com/ukatech/ukagaka-developer</link>
-    <description>伺か開発スキル for coding agent</description>
-    <category>tool</category>
-    <dc:creator>ukatech</dc:creator>
-    <guid isPermaLink="false">ukatech/ukagaka-developer</guid>
-    <pubDate>Thu, 03 Dec 2026 19:50:02 +0900</pubDate>
+    <pubDate>Sun, 06 Dec 2026 11:58:15 +0900</pubDate>
 </item>
 <item>
     <title>ponyaduma</title>
@@ -454,33 +490,6 @@
     <dc:creator>lost-nd-xxx</dc:creator>
     <guid isPermaLink="false">lost-nd-xxx/LuminousModulation_Radio</guid>
     <pubDate>Mon, 19 Oct 2026 16:17:43 +0900</pubDate>
-</item>
-<item>
-    <title>jong-rinrin</title>
-    <link>https://github.com/nikolat/jong-rinrin</link>
-    <description>麻雀クライアントゴースト</description>
-    <category>ghost</category>
-    <dc:creator>nikolat</dc:creator>
-    <guid isPermaLink="false">nikolat/jong-rinrin</guid>
-    <pubDate>Sun, 18 Oct 2026 08:01:35 +0900</pubDate>
-</item>
-<item>
-    <title>jong-whanwhan</title>
-    <link>https://github.com/nikolat/jong-whanwhan</link>
-    <description>麻雀クライアントゴースト</description>
-    <category>ghost</category>
-    <dc:creator>nikolat</dc:creator>
-    <guid isPermaLink="false">nikolat/jong-whanwhan</guid>
-    <pubDate>Sun, 18 Oct 2026 07:51:57 +0900</pubDate>
-</item>
-<item>
-    <title>jong-chunchun</title>
-    <link>https://github.com/nikolat/jong-chunchun</link>
-    <description>麻雀クライアントゴースト</description>
-    <category>ghost</category>
-    <dc:creator>nikolat</dc:creator>
-    <guid isPermaLink="false">nikolat/jong-chunchun</guid>
-    <pubDate>Sun, 18 Oct 2026 07:23:31 +0900</pubDate>
 </item>
 <item>
     <title>Satolist2</title>
@@ -958,15 +967,6 @@
     <dc:creator>nikolat</dc:creator>
     <guid isPermaLink="false">nikolat/bee</guid>
     <pubDate>Sat, 08 Feb 2025 11:54:34 +0900</pubDate>
-</item>
-<item>
-    <title>jong-bari</title>
-    <link>https://github.com/nikolat/jong-bari</link>
-    <description>麻雀サーバーゴースト</description>
-    <category>ghost</category>
-    <dc:creator>nikolat</dc:creator>
-    <guid isPermaLink="false">nikolat/jong-bari</guid>
-    <pubDate>Sat, 08 Feb 2025 11:05:37 +0900</pubDate>
 </item>
 <item>
     <title>MahjongUtil</title>
