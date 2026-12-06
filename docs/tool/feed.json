@@ -27,27 +27,6 @@
             ]
         },
         {
-            "id": "ukagaka-irono/ukagaka-studio",
-            "url": "https://github.com/ukagaka-irono/ukagaka-studio",
-            "title": "ukagaka-studio",
-            "content_text": "",
-            "summary": "Ukagaka Ghost Development Support Tool",
-            "date_published": "2026-10-24T13:56:12Z",
-            "date_modified": "2026-11-01T16:19:17Z",
-            "authors": [
-                {
-                    "name": "ukagaka-irono",
-                    "url": "https://github.com/ukagaka-irono",
-                    "avatar": "https://avatars.githubusercontent.com/u/336440384?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "ukagaka",
-                "ukagaka-tool"
-            ]
-        },
-        {
             "id": "tukinami/ayayatter",
             "url": "https://github.com/tukinami/ayayatter",
             "title": "ayayatter",

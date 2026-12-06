@@ -15,15 +15,6 @@
     <pubDate>Sun, 06 Dec 2026 16:40:02 +0900</pubDate>
 </item>
 <item>
-    <title>ukagaka-studio</title>
-    <link>https://github.com/ukagaka-irono/ukagaka-studio</link>
-    <description>Ukagaka Ghost Development Support Tool</description>
-    <category>tool</category>
-    <dc:creator>ukagaka-irono</dc:creator>
-    <guid isPermaLink="false">ukagaka-irono/ukagaka-studio</guid>
-    <pubDate>Mon, 02 Nov 2026 01:19:17 +0900</pubDate>
-</item>
-<item>
     <title>ayayatter</title>
     <link>https://github.com/tukinami/ayayatter</link>
     <description>formatter for yaya.</description>
