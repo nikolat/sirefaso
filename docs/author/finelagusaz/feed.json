@@ -1,0 +1,31 @@
+{
+    "version": "https://jsonfeed.org/version/1.1",
+    "title": "finelagusaz | 偽SiReFaSo",
+    "home_page_url": "https://nikolat.github.io/sirefaso/author/finelagusaz/",
+    "feed_url": "https://nikolat.github.io/sirefaso/author/finelagusaz/feed.json",
+    "description": "GitHubで公開されている伺か関連アプリの更新情報を一覧表示する",
+    "items": [
+        {
+            "id": "finelagusaz/the_Cassini_Division",
+            "url": "https://github.com/finelagusaz/the_Cassini_Division",
+            "title": "the_Cassini_Division",
+            "content_text": "",
+            "summary": "ゴースト「カッシーニの空隙」",
+            "date_published": "2022-06-11T15:12:54Z",
+            "date_modified": "2026-12-07T14:37:38Z",
+            "authors": [
+                {
+                    "name": "finelagusaz",
+                    "url": "https://github.com/finelagusaz",
+                    "avatar": "https://avatars.githubusercontent.com/u/4328918?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ]
+        }
+    ]
+}

@@ -6,18 +6,18 @@
     "description": "GitHubで公開されている伺か関連アプリの更新情報を一覧表示する",
     "items": [
         {
-            "id": "ponapalt/claudia",
-            "url": "https://github.com/ponapalt/claudia",
-            "title": "claudia",
+            "id": "finelagusaz/the_Cassini_Division",
+            "url": "https://github.com/finelagusaz/the_Cassini_Division",
+            "title": "the_Cassini_Division",
             "content_text": "",
-            "summary": "",
-            "date_published": "2026-09-19T08:39:56Z",
-            "date_modified": "2026-12-06T23:16:33Z",
+            "summary": "ゴースト「カッシーニの空隙」",
+            "date_published": "2022-06-11T15:12:54Z",
+            "date_modified": "2026-12-07T14:37:38Z",
             "authors": [
                 {
-                    "name": "ponapalt",
-                    "url": "https://github.com/ponapalt",
-                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
+                    "name": "finelagusaz",
+                    "url": "https://github.com/finelagusaz",
+                    "avatar": "https://avatars.githubusercontent.com/u/4328918?v=4"
                 }
             ],
             "tags": [
@@ -28,34 +28,13 @@
             ]
         },
         {
-            "id": "YAYA-shiori/yaya-shiori",
-            "url": "https://github.com/YAYA-shiori/yaya-shiori",
-            "title": "yaya-shiori",
-            "content_text": "",
-            "summary": "Yet Another AYA",
-            "date_published": "2015-05-29T01:09:27Z",
-            "date_modified": "2026-12-06T23:14:43Z",
-            "authors": [
-                {
-                    "name": "YAYA-shiori",
-                    "url": "https://github.com/YAYA-shiori",
-                    "avatar": "https://avatars.githubusercontent.com/u/111350830?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "ukagaka",
-                "ukagaka-shiori"
-            ]
-        },
-        {
             "id": "ekicyou/areka",
             "url": "https://github.com/ekicyou/areka",
             "title": "areka",
             "content_text": "",
             "summary": "That the one?",
             "date_published": "2026-02-14T01:23:18Z",
-            "date_modified": "2026-12-06T23:09:32Z",
+            "date_modified": "2026-12-07T11:36:27Z",
             "authors": [
                 {
                     "name": "ekicyou",
@@ -77,7 +56,7 @@
             "content_text": "",
             "summary": "Memories of pasta twine together—now and then a knot, yet always a delight.",
             "date_published": "2025-12-16T00:30:22Z",
-            "date_modified": "2026-12-06T11:34:45Z",
+            "date_modified": "2026-12-07T09:30:34Z",
             "authors": [
                 {
                     "name": "ekicyou",
@@ -87,6 +66,70 @@
             ],
             "tags": [
                 "pasta",
+                "sirefaso",
+                "ukagaka",
+                "ukagaka-shiori"
+            ]
+        },
+        {
+            "id": "ponapalt/claudia",
+            "url": "https://github.com/ponapalt/claudia",
+            "title": "claudia",
+            "content_text": "",
+            "summary": "",
+            "date_published": "2026-09-19T08:39:56Z",
+            "date_modified": "2026-12-07T06:27:18Z",
+            "authors": [
+                {
+                    "name": "ponapalt",
+                    "url": "https://github.com/ponapalt",
+                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ]
+        },
+        {
+            "id": "ukatech/ukagaka-developer",
+            "url": "https://github.com/ukatech/ukagaka-developer",
+            "title": "ukagaka-developer",
+            "content_text": "",
+            "summary": "伺か開発スキル for coding agent",
+            "date_published": "2026-10-25T10:06:57Z",
+            "date_modified": "2026-12-07T05:48:09Z",
+            "authors": [
+                {
+                    "name": "ukatech",
+                    "url": "https://github.com/ukatech",
+                    "avatar": "https://avatars.githubusercontent.com/u/93071945?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "ukagaka",
+                "ukagaka-tool"
+            ]
+        },
+        {
+            "id": "YAYA-shiori/yaya-shiori",
+            "url": "https://github.com/YAYA-shiori/yaya-shiori",
+            "title": "yaya-shiori",
+            "content_text": "",
+            "summary": "Yet Another AYA",
+            "date_published": "2015-05-29T01:09:27Z",
+            "date_modified": "2026-12-06T23:14:43Z",
+            "authors": [
+                {
+                    "name": "YAYA-shiori",
+                    "url": "https://github.com/YAYA-shiori",
+                    "avatar": "https://avatars.githubusercontent.com/u/111350830?v=4"
+                }
+            ],
+            "tags": [
                 "sirefaso",
                 "ukagaka",
                 "ukagaka-shiori"
@@ -307,27 +350,6 @@
             ]
         },
         {
-            "id": "ukatech/ukagaka-developer",
-            "url": "https://github.com/ukatech/ukagaka-developer",
-            "title": "ukagaka-developer",
-            "content_text": "",
-            "summary": "伺か開発スキル for coding agent",
-            "date_published": "2026-10-25T10:06:57Z",
-            "date_modified": "2026-12-06T07:40:02Z",
-            "authors": [
-                {
-                    "name": "ukatech",
-                    "url": "https://github.com/ukatech",
-                    "avatar": "https://avatars.githubusercontent.com/u/93071945?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "ukagaka",
-                "ukagaka-tool"
-            ]
-        },
-        {
             "id": "ukatech/ukadoc-spec",
             "url": "https://github.com/ukatech/ukadoc-spec",
             "title": "ukadoc-spec",
@@ -515,6 +537,27 @@
                 "sirefaso",
                 "ukagaka",
                 "ukagaka-spec"
+            ]
+        },
+        {
+            "id": "ukagaka-irono/pono-droid",
+            "url": "https://github.com/ukagaka-irono/pono-droid",
+            "title": "pono-droid",
+            "content_text": "",
+            "summary": "Ukagaka for Android",
+            "date_published": "2026-10-21T15:29:39Z",
+            "date_modified": "2026-11-20T11:31:28Z",
+            "authors": [
+                {
+                    "name": "ukagaka-irono",
+                    "url": "https://github.com/ukagaka-irono",
+                    "avatar": "https://avatars.githubusercontent.com/u/336440384?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "ukagaka",
+                "ukagaka-baseware"
             ]
         },
         {
@@ -712,27 +755,6 @@
                 "sosiremi",
                 "ukagaka",
                 "ukagaka-ghost"
-            ]
-        },
-        {
-            "id": "ukagaka-irono/pono-droid",
-            "url": "https://github.com/ukagaka-irono/pono-droid",
-            "title": "pono-droid",
-            "content_text": "",
-            "summary": "Ukagaka for Android",
-            "date_published": "2026-10-21T15:29:39Z",
-            "date_modified": "2026-11-20T11:31:28Z",
-            "authors": [
-                {
-                    "name": "ukagaka-irono",
-                    "url": "https://github.com/ukagaka-irono",
-                    "avatar": "https://avatars.githubusercontent.com/u/336440384?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "ukagaka",
-                "ukagaka-baseware"
             ]
         },
         {

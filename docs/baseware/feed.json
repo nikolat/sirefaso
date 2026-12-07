@@ -12,7 +12,7 @@
             "content_text": "",
             "summary": "That the one?",
             "date_published": "2026-02-14T01:23:18Z",
-            "date_modified": "2026-12-06T23:09:32Z",
+            "date_modified": "2026-12-07T11:36:27Z",
             "authors": [
                 {
                     "name": "ekicyou",
@@ -70,6 +70,27 @@
             ]
         },
         {
+            "id": "ukagaka-irono/pono-droid",
+            "url": "https://github.com/ukagaka-irono/pono-droid",
+            "title": "pono-droid",
+            "content_text": "",
+            "summary": "Ukagaka for Android",
+            "date_published": "2026-10-21T15:29:39Z",
+            "date_modified": "2026-11-20T11:31:28Z",
+            "authors": [
+                {
+                    "name": "ukagaka-irono",
+                    "url": "https://github.com/ukagaka-irono",
+                    "avatar": "https://avatars.githubusercontent.com/u/336440384?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "ukagaka",
+                "ukagaka-baseware"
+            ]
+        },
+        {
             "id": "opera7133/Utatane",
             "url": "https://github.com/opera7133/Utatane",
             "title": "Utatane",
@@ -108,27 +129,6 @@
             ],
             "tags": [
                 "desktop-pet",
-                "sirefaso",
-                "ukagaka",
-                "ukagaka-baseware"
-            ]
-        },
-        {
-            "id": "ukagaka-irono/pono-droid",
-            "url": "https://github.com/ukagaka-irono/pono-droid",
-            "title": "pono-droid",
-            "content_text": "",
-            "summary": "Ukagaka for Android",
-            "date_published": "2026-10-21T15:29:39Z",
-            "date_modified": "2026-11-20T11:31:28Z",
-            "authors": [
-                {
-                    "name": "ukagaka-irono",
-                    "url": "https://github.com/ukagaka-irono",
-                    "avatar": "https://avatars.githubusercontent.com/u/336440384?v=4"
-                }
-            ],
-            "tags": [
                 "sirefaso",
                 "ukagaka",
                 "ukagaka-baseware"
