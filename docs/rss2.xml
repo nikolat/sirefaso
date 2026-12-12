@@ -6,13 +6,22 @@
 <description>GitHubで公開されている伺か関連アプリの更新情報を一覧表示する</description>
 <atom:link href="https://nikolat.github.io/sirefaso/rss2.xml" rel="self" type="application/rss+xml" />
 <item>
+    <title>ukadoc-spec</title>
+    <link>https://github.com/ukatech/ukadoc-spec</link>
+    <description>Ukagaka Spec Repo</description>
+    <category>spec</category>
+    <dc:creator>ukatech</dc:creator>
+    <guid isPermaLink="false">ukatech/ukadoc-spec</guid>
+    <pubDate>Sat, 12 Dec 2026 13:14:17 +0900</pubDate>
+</item>
+<item>
     <title>areka</title>
     <link>https://github.com/ekicyou/areka</link>
     <description>That the one?</description>
     <category>baseware</category>
     <dc:creator>ekicyou</dc:creator>
     <guid isPermaLink="false">ekicyou/areka</guid>
-    <pubDate>Sat, 12 Dec 2026 00:31:49 +0900</pubDate>
+    <pubDate>Sat, 12 Dec 2026 16:56:42 +0900</pubDate>
 </item>
 <item>
     <title>pasta</title>
@@ -31,15 +40,6 @@
     <dc:creator>Tatakinov</dc:creator>
     <guid isPermaLink="false">Tatakinov/ninixw</guid>
     <pubDate>Fri, 11 Dec 2026 21:48:46 +0900</pubDate>
-</item>
-<item>
-    <title>ukadoc-spec</title>
-    <link>https://github.com/ukatech/ukadoc-spec</link>
-    <description>Ukagaka Spec Repo</description>
-    <category>spec</category>
-    <dc:creator>ukatech</dc:creator>
-    <guid isPermaLink="false">ukatech/ukadoc-spec</guid>
-    <pubDate>Fri, 11 Dec 2026 09:36:56 +0900</pubDate>
 </item>
 <item>
     <title>yaya-docs</title>
@@ -102,7 +102,7 @@
     <category>baseware</category>
     <dc:creator>nanaisisi</dc:creator>
     <guid isPermaLink="false">nanaisisi/nanai-android-mascot</guid>
-    <pubDate>Fri, 11 Dec 2026 09:12:06 +0900</pubDate>
+    <pubDate>Sat, 12 Dec 2026 17:17:55 +0900</pubDate>
 </item>
 <item>
     <title>ponyaduma</title>
