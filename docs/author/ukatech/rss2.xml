@@ -12,7 +12,34 @@
     <category>spec</category>
     <dc:creator>ukatech</dc:creator>
     <guid isPermaLink="false">ukatech/ukadoc-ssp</guid>
-    <pubDate>Sun, 13 Dec 2026 08:13:48 +0900</pubDate>
+    <pubDate>Sun, 13 Dec 2026 14:24:29 +0900</pubDate>
+</item>
+<item>
+    <title>kawari-docs</title>
+    <link>https://github.com/ukatech/kawari-docs</link>
+    <description>華和梨9仕様書</description>
+    <category>spec</category>
+    <dc:creator>ukatech</dc:creator>
+    <guid isPermaLink="false">ukatech/kawari-docs</guid>
+    <pubDate>Sun, 13 Dec 2026 10:49:42 +0900</pubDate>
+</item>
+<item>
+    <title>satori-docs</title>
+    <link>https://github.com/ukatech/satori-docs</link>
+    <description>里々仕様書</description>
+    <category>spec</category>
+    <dc:creator>ukatech</dc:creator>
+    <guid isPermaLink="false">ukatech/satori-docs</guid>
+    <pubDate>Sun, 13 Dec 2026 10:49:37 +0900</pubDate>
+</item>
+<item>
+    <title>ssp-i18n</title>
+    <link>https://github.com/ukatech/ssp-i18n</link>
+    <description>ssp language resource</description>
+    <category>i18n</category>
+    <dc:creator>ukatech</dc:creator>
+    <guid isPermaLink="false">ukatech/ssp-i18n</guid>
+    <pubDate>Sun, 13 Dec 2026 08:22:14 +0900</pubDate>
 </item>
 <item>
     <title>ukadoc-spec</title>
@@ -33,15 +60,6 @@
     <pubDate>Mon, 07 Dec 2026 14:48:09 +0900</pubDate>
 </item>
 <item>
-    <title>ssp-i18n</title>
-    <link>https://github.com/ukatech/ssp-i18n</link>
-    <description>ssp language resource</description>
-    <category>i18n</category>
-    <dc:creator>ukatech</dc:creator>
-    <guid isPermaLink="false">ukatech/ssp-i18n</guid>
-    <pubDate>Sun, 13 Dec 2026 08:22:14 +0900</pubDate>
-</item>
-<item>
     <title>kawari</title>
     <link>https://github.com/ukatech/kawari</link>
     <description>pseudo AI module for SHIORI/2.x or SHIORI/3.0 protcol</description>
@@ -51,15 +69,6 @@
     <pubDate>Mon, 23 Nov 2026 08:12:22 +0900</pubDate>
 </item>
 <item>
-    <title>kawari-docs</title>
-    <link>https://github.com/ukatech/kawari-docs</link>
-    <description>華和梨9仕様書</description>
-    <category>spec</category>
-    <dc:creator>ukatech</dc:creator>
-    <guid isPermaLink="false">ukatech/kawari-docs</guid>
-    <pubDate>Mon, 23 Nov 2026 08:12:00 +0900</pubDate>
-</item>
-<item>
     <title>satoriya-shiori</title>
     <link>https://github.com/ukatech/satoriya-shiori</link>
     <description>Yet Another SATORI</description>
@@ -67,15 +76,6 @@
     <dc:creator>ukatech</dc:creator>
     <guid isPermaLink="false">ukatech/satoriya-shiori</guid>
     <pubDate>Tue, 17 Nov 2026 10:58:55 +0900</pubDate>
-</item>
-<item>
-    <title>satori-docs</title>
-    <link>https://github.com/ukatech/satori-docs</link>
-    <description>里々仕様書</description>
-    <category>spec</category>
-    <dc:creator>ukatech</dc:creator>
-    <guid isPermaLink="false">ukatech/satori-docs</guid>
-    <pubDate>Tue, 17 Nov 2026 10:38:48 +0900</pubDate>
 </item>
 <item>
     <title>POST_and_KOMAINU_V2</title>

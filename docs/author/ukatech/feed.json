@@ -12,7 +12,7 @@
             "content_text": "",
             "summary": "SSP Help",
             "date_published": "2026-10-24T09:52:12Z",
-            "date_modified": "2026-12-12T23:13:48Z",
+            "date_modified": "2026-12-13T05:24:29Z",
             "authors": [
                 {
                     "name": "ukatech",
@@ -24,6 +24,69 @@
                 "sirefaso",
                 "ukagaka",
                 "ukagaka-spec"
+            ]
+        },
+        {
+            "id": "ukatech/kawari-docs",
+            "url": "https://github.com/ukatech/kawari-docs",
+            "title": "kawari-docs",
+            "content_text": "",
+            "summary": "華和梨9仕様書",
+            "date_published": "2026-10-24T16:44:50Z",
+            "date_modified": "2026-12-13T01:49:42Z",
+            "authors": [
+                {
+                    "name": "ukatech",
+                    "url": "https://github.com/ukatech",
+                    "avatar": "https://avatars.githubusercontent.com/u/93071945?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "ukagaka",
+                "ukagaka-spec"
+            ]
+        },
+        {
+            "id": "ukatech/satori-docs",
+            "url": "https://github.com/ukatech/satori-docs",
+            "title": "satori-docs",
+            "content_text": "",
+            "summary": "里々仕様書",
+            "date_published": "2026-09-29T04:41:45Z",
+            "date_modified": "2026-12-13T01:49:37Z",
+            "authors": [
+                {
+                    "name": "ukatech",
+                    "url": "https://github.com/ukatech",
+                    "avatar": "https://avatars.githubusercontent.com/u/93071945?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "ukagaka",
+                "ukagaka-spec"
+            ]
+        },
+        {
+            "id": "ukatech/ssp-i18n",
+            "url": "https://github.com/ukatech/ssp-i18n",
+            "title": "ssp-i18n",
+            "content_text": "",
+            "summary": "ssp language resource",
+            "date_published": "2026-06-04T22:59:58Z",
+            "date_modified": "2026-12-12T23:22:14Z",
+            "authors": [
+                {
+                    "name": "ukatech",
+                    "url": "https://github.com/ukatech",
+                    "avatar": "https://avatars.githubusercontent.com/u/93071945?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "ukagaka",
+                "ukagaka-i18n"
             ]
         },
         {
@@ -69,27 +132,6 @@
             ]
         },
         {
-            "id": "ukatech/ssp-i18n",
-            "url": "https://github.com/ukatech/ssp-i18n",
-            "title": "ssp-i18n",
-            "content_text": "",
-            "summary": "ssp language resource",
-            "date_published": "2026-06-04T22:59:58Z",
-            "date_modified": "2026-12-12T23:22:14Z",
-            "authors": [
-                {
-                    "name": "ukatech",
-                    "url": "https://github.com/ukatech",
-                    "avatar": "https://avatars.githubusercontent.com/u/93071945?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "ukagaka",
-                "ukagaka-i18n"
-            ]
-        },
-        {
             "id": "ukatech/kawari",
             "url": "https://github.com/ukatech/kawari",
             "title": "kawari",
@@ -111,27 +153,6 @@
             ]
         },
         {
-            "id": "ukatech/kawari-docs",
-            "url": "https://github.com/ukatech/kawari-docs",
-            "title": "kawari-docs",
-            "content_text": "",
-            "summary": "華和梨9仕様書",
-            "date_published": "2026-10-24T16:44:50Z",
-            "date_modified": "2026-11-22T23:12:00Z",
-            "authors": [
-                {
-                    "name": "ukatech",
-                    "url": "https://github.com/ukatech",
-                    "avatar": "https://avatars.githubusercontent.com/u/93071945?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "ukagaka",
-                "ukagaka-spec"
-            ]
-        },
-        {
             "id": "ukatech/satoriya-shiori",
             "url": "https://github.com/ukatech/satoriya-shiori",
             "title": "satoriya-shiori",
@@ -150,27 +171,6 @@
                 "sirefaso",
                 "ukagaka",
                 "ukagaka-shiori"
-            ]
-        },
-        {
-            "id": "ukatech/satori-docs",
-            "url": "https://github.com/ukatech/satori-docs",
-            "title": "satori-docs",
-            "content_text": "",
-            "summary": "里々仕様書",
-            "date_published": "2026-09-29T04:41:45Z",
-            "date_modified": "2026-11-17T01:38:48Z",
-            "authors": [
-                {
-                    "name": "ukatech",
-                    "url": "https://github.com/ukatech",
-                    "avatar": "https://avatars.githubusercontent.com/u/93071945?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "ukagaka",
-                "ukagaka-spec"
             ]
         },
         {
