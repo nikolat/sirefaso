@@ -6,6 +6,69 @@
     "description": "GitHubで公開されている伺か関連アプリの更新情報を一覧表示する",
     "items": [
         {
+            "id": "ekicyou/areka",
+            "url": "https://github.com/ekicyou/areka",
+            "title": "areka",
+            "content_text": "",
+            "summary": "That the one?",
+            "date_published": "2026-02-14T01:23:18Z",
+            "date_modified": "2026-12-13T00:01:12Z",
+            "authors": [
+                {
+                    "name": "ekicyou",
+                    "url": "https://github.com/ekicyou",
+                    "avatar": "https://avatars.githubusercontent.com/u/2337830?v=4"
+                }
+            ],
+            "tags": [
+                "areka",
+                "sirefaso",
+                "ukagaka",
+                "ukagaka-baseware"
+            ]
+        },
+        {
+            "id": "ukatech/ukadoc-ssp",
+            "url": "https://github.com/ukatech/ukadoc-ssp",
+            "title": "ukadoc-ssp",
+            "content_text": "",
+            "summary": "SSP Help",
+            "date_published": "2026-10-24T09:52:12Z",
+            "date_modified": "2026-12-12T23:13:48Z",
+            "authors": [
+                {
+                    "name": "ukatech",
+                    "url": "https://github.com/ukatech",
+                    "avatar": "https://avatars.githubusercontent.com/u/93071945?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "ukagaka",
+                "ukagaka-spec"
+            ]
+        },
+        {
+            "id": "nanaisisi/nanai-android-mascot",
+            "url": "https://github.com/nanaisisi/nanai-android-mascot",
+            "title": "nanai-android-mascot",
+            "content_text": "",
+            "summary": "",
+            "date_published": "2025-04-20T10:52:18Z",
+            "date_modified": "2026-12-12T10:00:26Z",
+            "authors": [
+                {
+                    "name": "nanaisisi",
+                    "url": "https://github.com/nanaisisi",
+                    "avatar": "https://avatars.githubusercontent.com/u/131863615?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "ukagaka-baseware"
+            ]
+        },
+        {
             "id": "ukatech/ukadoc-spec",
             "url": "https://github.com/ukatech/ukadoc-spec",
             "title": "ukadoc-spec",
@@ -27,35 +90,13 @@
             ]
         },
         {
-            "id": "ekicyou/areka",
-            "url": "https://github.com/ekicyou/areka",
-            "title": "areka",
-            "content_text": "",
-            "summary": "That the one?",
-            "date_published": "2026-02-14T01:23:18Z",
-            "date_modified": "2026-12-12T07:56:42Z",
-            "authors": [
-                {
-                    "name": "ekicyou",
-                    "url": "https://github.com/ekicyou",
-                    "avatar": "https://avatars.githubusercontent.com/u/2337830?v=4"
-                }
-            ],
-            "tags": [
-                "areka",
-                "sirefaso",
-                "ukagaka",
-                "ukagaka-baseware"
-            ]
-        },
-        {
             "id": "ekicyou/pasta",
             "url": "https://github.com/ekicyou/pasta",
             "title": "pasta",
             "content_text": "",
             "summary": "Memories of pasta twine together—now and then a knot, yet always a delight.",
             "date_published": "2025-12-16T00:30:22Z",
-            "date_modified": "2026-12-11T13:39:32Z",
+            "date_modified": "2026-12-13T00:07:17Z",
             "authors": [
                 {
                     "name": "ekicyou",
@@ -219,26 +260,6 @@
                 "sirefaso",
                 "ukagaka",
                 "ukagaka-shiori"
-            ]
-        },
-        {
-            "id": "nanaisisi/nanai-android-mascot",
-            "url": "https://github.com/nanaisisi/nanai-android-mascot",
-            "title": "nanai-android-mascot",
-            "content_text": "",
-            "summary": "for android app. None completion. ",
-            "date_published": "2025-04-20T10:52:18Z",
-            "date_modified": "2026-12-12T08:17:55Z",
-            "authors": [
-                {
-                    "name": "nanaisisi",
-                    "url": "https://github.com/nanaisisi",
-                    "avatar": "https://avatars.githubusercontent.com/u/131863615?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "ukagaka-baseware"
             ]
         },
         {
@@ -484,7 +505,7 @@
             "content_text": "",
             "summary": "ssp language resource",
             "date_published": "2026-06-04T22:59:58Z",
-            "date_modified": "2026-12-01T04:51:30Z",
+            "date_modified": "2026-12-12T23:22:14Z",
             "authors": [
                 {
                     "name": "ukatech",
@@ -496,27 +517,6 @@
                 "sirefaso",
                 "ukagaka",
                 "ukagaka-i18n"
-            ]
-        },
-        {
-            "id": "ukatech/ukadoc-ssp",
-            "url": "https://github.com/ukatech/ukadoc-ssp",
-            "title": "ukadoc-ssp",
-            "content_text": "",
-            "summary": "SSP Help",
-            "date_published": "2026-10-24T09:52:12Z",
-            "date_modified": "2026-12-01T01:55:54Z",
-            "authors": [
-                {
-                    "name": "ukatech",
-                    "url": "https://github.com/ukatech",
-                    "avatar": "https://avatars.githubusercontent.com/u/93071945?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "ukagaka",
-                "ukagaka-spec"
             ]
         },
         {
