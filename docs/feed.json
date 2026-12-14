@@ -6,13 +6,13 @@
     "description": "GitHubで公開されている伺か関連アプリの更新情報を一覧表示する",
     "items": [
         {
-            "id": "ponapalt/DE10_3001",
-            "url": "https://github.com/ponapalt/DE10_3001",
-            "title": "DE10_3001",
+            "id": "ponapalt/claudia",
+            "url": "https://github.com/ponapalt/claudia",
+            "title": "claudia",
             "content_text": "",
             "summary": "",
-            "date_published": "2026-12-13T09:12:21Z",
-            "date_modified": "2026-12-13T12:12:58Z",
+            "date_published": "2026-09-19T08:39:56Z",
+            "date_modified": "2026-12-13T23:58:12Z",
             "authors": [
                 {
                     "name": "ponapalt",
@@ -25,6 +25,27 @@
                 "sosiremi",
                 "ukagaka",
                 "ukagaka-ghost"
+            ]
+        },
+        {
+            "id": "ukatech/ukadoc-spec",
+            "url": "https://github.com/ukatech/ukadoc-spec",
+            "title": "ukadoc-spec",
+            "content_text": "",
+            "summary": "Ukagaka Spec Repo",
+            "date_published": "2026-10-24T07:24:02Z",
+            "date_modified": "2026-12-13T20:46:37Z",
+            "authors": [
+                {
+                    "name": "ukatech",
+                    "url": "https://github.com/ukatech",
+                    "avatar": "https://avatars.githubusercontent.com/u/93071945?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "ukagaka",
+                "ukagaka-spec"
             ]
         },
         {
@@ -47,6 +68,28 @@
                 "sirefaso",
                 "ukagaka",
                 "ukagaka-baseware"
+            ]
+        },
+        {
+            "id": "ponapalt/DE10_3001",
+            "url": "https://github.com/ponapalt/DE10_3001",
+            "title": "DE10_3001",
+            "content_text": "",
+            "summary": "",
+            "date_published": "2026-12-13T09:12:21Z",
+            "date_modified": "2026-12-13T12:12:58Z",
+            "authors": [
+                {
+                    "name": "ponapalt",
+                    "url": "https://github.com/ponapalt",
+                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
             ]
         },
         {
@@ -77,7 +120,7 @@
             "content_text": "",
             "summary": "",
             "date_published": "2025-04-20T10:52:18Z",
-            "date_modified": "2026-12-13T13:13:12Z",
+            "date_modified": "2026-12-13T16:19:19Z",
             "authors": [
                 {
                     "name": "nanaisisi",
@@ -197,27 +240,6 @@
             ]
         },
         {
-            "id": "ukatech/ukadoc-spec",
-            "url": "https://github.com/ukatech/ukadoc-spec",
-            "title": "ukadoc-spec",
-            "content_text": "",
-            "summary": "Ukagaka Spec Repo",
-            "date_published": "2026-10-24T07:24:02Z",
-            "date_modified": "2026-12-12T04:14:17Z",
-            "authors": [
-                {
-                    "name": "ukatech",
-                    "url": "https://github.com/ukatech",
-                    "avatar": "https://avatars.githubusercontent.com/u/93071945?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "ukagaka",
-                "ukagaka-spec"
-            ]
-        },
-        {
             "id": "Tatakinov/ninixw",
             "url": "https://github.com/Tatakinov/ninixw",
             "title": "ninixw",
@@ -259,28 +281,6 @@
                 "sirefaso",
                 "ukagaka",
                 "ukagaka-baseware"
-            ]
-        },
-        {
-            "id": "ponapalt/claudia",
-            "url": "https://github.com/ponapalt/claudia",
-            "title": "claudia",
-            "content_text": "",
-            "summary": "",
-            "date_published": "2026-09-19T08:39:56Z",
-            "date_modified": "2026-12-09T08:07:00Z",
-            "authors": [
-                {
-                    "name": "ponapalt",
-                    "url": "https://github.com/ponapalt",
-                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "sosiremi",
-                "ukagaka",
-                "ukagaka-ghost"
             ]
         },
         {
