@@ -6,6 +6,94 @@
     "description": "GitHubで公開されている伺か関連アプリの更新情報を一覧表示する",
     "items": [
         {
+            "id": "Tatakinov/ninix-kagari",
+            "url": "https://github.com/Tatakinov/ninix-kagari",
+            "title": "ninix-kagari",
+            "content_text": "",
+            "summary": "A fork of ninix-aya",
+            "date_published": "2024-02-01T12:35:02Z",
+            "date_modified": "2026-12-15T14:49:47Z",
+            "authors": [
+                {
+                    "name": "Tatakinov",
+                    "url": "https://github.com/Tatakinov",
+                    "avatar": "https://avatars.githubusercontent.com/u/75240817?v=4"
+                }
+            ],
+            "tags": [
+                "desktop-pet",
+                "sirefaso",
+                "ukagaka",
+                "ukagaka-baseware"
+            ]
+        },
+        {
+            "id": "Tatakinov/ninixw",
+            "url": "https://github.com/Tatakinov/ninixw",
+            "title": "ninixw",
+            "content_text": "",
+            "summary": "An ukagaka baseware inspired by ninix-kagari",
+            "date_published": "2026-10-21T12:38:54Z",
+            "date_modified": "2026-12-15T14:49:15Z",
+            "authors": [
+                {
+                    "name": "Tatakinov",
+                    "url": "https://github.com/Tatakinov",
+                    "avatar": "https://avatars.githubusercontent.com/u/75240817?v=4"
+                }
+            ],
+            "tags": [
+                "desktop-pet",
+                "sirefaso",
+                "ukagaka",
+                "ukagaka-baseware"
+            ]
+        },
+        {
+            "id": "ekicyou/areka",
+            "url": "https://github.com/ekicyou/areka",
+            "title": "areka",
+            "content_text": "",
+            "summary": "That the one?",
+            "date_published": "2026-02-14T01:23:18Z",
+            "date_modified": "2026-12-15T13:08:06Z",
+            "authors": [
+                {
+                    "name": "ekicyou",
+                    "url": "https://github.com/ekicyou",
+                    "avatar": "https://avatars.githubusercontent.com/u/2337830?v=4"
+                }
+            ],
+            "tags": [
+                "areka",
+                "sirefaso",
+                "ukagaka",
+                "ukagaka-baseware"
+            ]
+        },
+        {
+            "id": "ekicyou/pasta",
+            "url": "https://github.com/ekicyou/pasta",
+            "title": "pasta",
+            "content_text": "",
+            "summary": "Memories of pasta twine together—now and then a knot, yet always a delight.",
+            "date_published": "2025-12-16T00:30:22Z",
+            "date_modified": "2026-12-15T00:59:55Z",
+            "authors": [
+                {
+                    "name": "ekicyou",
+                    "url": "https://github.com/ekicyou",
+                    "avatar": "https://avatars.githubusercontent.com/u/2337830?v=4"
+                }
+            ],
+            "tags": [
+                "pasta",
+                "sirefaso",
+                "ukagaka",
+                "ukagaka-shiori"
+            ]
+        },
+        {
             "id": "opera7133/Utatane",
             "url": "https://github.com/opera7133/Utatane",
             "title": "Utatane",
@@ -47,28 +135,6 @@
                 "sosiremi",
                 "ukagaka",
                 "ukagaka-ghost"
-            ]
-        },
-        {
-            "id": "ekicyou/areka",
-            "url": "https://github.com/ekicyou/areka",
-            "title": "areka",
-            "content_text": "",
-            "summary": "That the one?",
-            "date_published": "2026-02-14T01:23:18Z",
-            "date_modified": "2026-12-14T12:20:09Z",
-            "authors": [
-                {
-                    "name": "ekicyou",
-                    "url": "https://github.com/ekicyou",
-                    "avatar": "https://avatars.githubusercontent.com/u/2337830?v=4"
-                }
-            ],
-            "tags": [
-                "areka",
-                "sirefaso",
-                "ukagaka",
-                "ukagaka-baseware"
             ]
         },
         {
@@ -164,7 +230,7 @@
             "content_text": "",
             "summary": "",
             "date_published": "2025-04-20T10:52:18Z",
-            "date_modified": "2026-12-13T16:19:19Z",
+            "date_modified": "2026-12-15T11:38:53Z",
             "authors": [
                 {
                     "name": "nanaisisi",
@@ -241,28 +307,6 @@
             ]
         },
         {
-            "id": "ekicyou/pasta",
-            "url": "https://github.com/ekicyou/pasta",
-            "title": "pasta",
-            "content_text": "",
-            "summary": "Memories of pasta twine together—now and then a knot, yet always a delight.",
-            "date_published": "2025-12-16T00:30:22Z",
-            "date_modified": "2026-12-13T00:07:17Z",
-            "authors": [
-                {
-                    "name": "ekicyou",
-                    "url": "https://github.com/ekicyou",
-                    "avatar": "https://avatars.githubusercontent.com/u/2337830?v=4"
-                }
-            ],
-            "tags": [
-                "pasta",
-                "sirefaso",
-                "ukagaka",
-                "ukagaka-shiori"
-            ]
-        },
-        {
             "id": "ukatech/ssp-i18n",
             "url": "https://github.com/ukatech/ssp-i18n",
             "title": "ssp-i18n",
@@ -281,28 +325,6 @@
                 "sirefaso",
                 "ukagaka",
                 "ukagaka-i18n"
-            ]
-        },
-        {
-            "id": "Tatakinov/ninixw",
-            "url": "https://github.com/Tatakinov/ninixw",
-            "title": "ninixw",
-            "content_text": "",
-            "summary": "An ukagaka baseware inspired by ninix-kagari",
-            "date_published": "2026-10-21T12:38:54Z",
-            "date_modified": "2026-12-11T12:48:46Z",
-            "authors": [
-                {
-                    "name": "Tatakinov",
-                    "url": "https://github.com/Tatakinov",
-                    "avatar": "https://avatars.githubusercontent.com/u/75240817?v=4"
-                }
-            ],
-            "tags": [
-                "desktop-pet",
-                "sirefaso",
-                "ukagaka",
-                "ukagaka-baseware"
             ]
         },
         {
@@ -710,28 +732,6 @@
                 "sosiremi",
                 "ukagaka",
                 "ukagaka-ghost"
-            ]
-        },
-        {
-            "id": "Tatakinov/ninix-kagari",
-            "url": "https://github.com/Tatakinov/ninix-kagari",
-            "title": "ninix-kagari",
-            "content_text": "",
-            "summary": "A fork of ninix-aya",
-            "date_published": "2024-02-01T12:35:02Z",
-            "date_modified": "2026-11-08T04:36:54Z",
-            "authors": [
-                {
-                    "name": "Tatakinov",
-                    "url": "https://github.com/Tatakinov",
-                    "avatar": "https://avatars.githubusercontent.com/u/75240817?v=4"
-                }
-            ],
-            "tags": [
-                "desktop-pet",
-                "sirefaso",
-                "ukagaka",
-                "ukagaka-baseware"
             ]
         },
         {
