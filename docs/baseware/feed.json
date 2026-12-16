@@ -6,35 +6,13 @@
     "description": "GitHubで公開されている伺か関連アプリの更新情報を一覧表示する",
     "items": [
         {
-            "id": "Tatakinov/ninix-kagari",
-            "url": "https://github.com/Tatakinov/ninix-kagari",
-            "title": "ninix-kagari",
-            "content_text": "",
-            "summary": "A fork of ninix-aya",
-            "date_published": "2024-02-01T12:35:02Z",
-            "date_modified": "2026-12-15T14:49:47Z",
-            "authors": [
-                {
-                    "name": "Tatakinov",
-                    "url": "https://github.com/Tatakinov",
-                    "avatar": "https://avatars.githubusercontent.com/u/75240817?v=4"
-                }
-            ],
-            "tags": [
-                "desktop-pet",
-                "sirefaso",
-                "ukagaka",
-                "ukagaka-baseware"
-            ]
-        },
-        {
             "id": "Tatakinov/ninixw",
             "url": "https://github.com/Tatakinov/ninixw",
             "title": "ninixw",
             "content_text": "",
             "summary": "An ukagaka baseware inspired by ninix-kagari",
             "date_published": "2026-10-21T12:38:54Z",
-            "date_modified": "2026-12-15T14:49:15Z",
+            "date_modified": "2026-12-16T13:30:37Z",
             "authors": [
                 {
                     "name": "Tatakinov",
@@ -56,7 +34,7 @@
             "content_text": "",
             "summary": "That the one?",
             "date_published": "2026-02-14T01:23:18Z",
-            "date_modified": "2026-12-15T13:08:06Z",
+            "date_modified": "2026-12-16T09:37:35Z",
             "authors": [
                 {
                     "name": "ekicyou",
@@ -66,6 +44,28 @@
             ],
             "tags": [
                 "areka",
+                "sirefaso",
+                "ukagaka",
+                "ukagaka-baseware"
+            ]
+        },
+        {
+            "id": "Tatakinov/ninix-kagari",
+            "url": "https://github.com/Tatakinov/ninix-kagari",
+            "title": "ninix-kagari",
+            "content_text": "",
+            "summary": "A fork of ninix-aya",
+            "date_published": "2024-02-01T12:35:02Z",
+            "date_modified": "2026-12-15T14:49:47Z",
+            "authors": [
+                {
+                    "name": "Tatakinov",
+                    "url": "https://github.com/Tatakinov",
+                    "avatar": "https://avatars.githubusercontent.com/u/75240817?v=4"
+                }
+            ],
+            "tags": [
+                "desktop-pet",
                 "sirefaso",
                 "ukagaka",
                 "ukagaka-baseware"
@@ -100,7 +100,7 @@
             "content_text": "",
             "summary": "",
             "date_published": "2025-04-20T10:52:18Z",
-            "date_modified": "2026-12-15T11:38:53Z",
+            "date_modified": "2026-12-16T08:38:04Z",
             "authors": [
                 {
                     "name": "nanaisisi",
