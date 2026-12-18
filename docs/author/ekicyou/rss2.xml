@@ -6,22 +6,22 @@
 <description>GitHubで公開されている伺か関連アプリの更新情報を一覧表示する</description>
 <atom:link href="https://nikolat.github.io/sirefaso/author/ekicyou/rss2.xml" rel="self" type="application/rss+xml" />
 <item>
-    <title>areka</title>
-    <link>https://github.com/ekicyou/areka</link>
-    <description>That the one?</description>
-    <category>baseware</category>
-    <dc:creator>ekicyou</dc:creator>
-    <guid isPermaLink="false">ekicyou/areka</guid>
-    <pubDate>Fri, 18 Dec 2026 13:08:02 +0900</pubDate>
-</item>
-<item>
     <title>pasta</title>
     <link>https://github.com/ekicyou/pasta</link>
     <description>Memories of pasta twine together—now and then a knot, yet always a delight.</description>
     <category>shiori</category>
     <dc:creator>ekicyou</dc:creator>
     <guid isPermaLink="false">ekicyou/pasta</guid>
-    <pubDate>Fri, 18 Dec 2026 11:29:30 +0900</pubDate>
+    <pubDate>Fri, 18 Dec 2026 14:55:55 +0900</pubDate>
+</item>
+<item>
+    <title>areka</title>
+    <link>https://github.com/ekicyou/areka</link>
+    <description>That the one?</description>
+    <category>baseware</category>
+    <dc:creator>ekicyou</dc:creator>
+    <guid isPermaLink="false">ekicyou/areka</guid>
+    <pubDate>Fri, 18 Dec 2026 14:55:04 +0900</pubDate>
 </item>
 </channel>
 </rss>

@@ -6,13 +6,101 @@
     "description": "GitHubで公開されている伺か関連アプリの更新情報を一覧表示する",
     "items": [
         {
+            "id": "ponapalt/syoko",
+            "url": "https://github.com/ponapalt/syoko",
+            "title": "syoko",
+            "content_text": "",
+            "summary": "",
+            "date_published": "2026-12-18T12:11:29Z",
+            "date_modified": "2026-12-18T12:35:57Z",
+            "authors": [
+                {
+                    "name": "ponapalt",
+                    "url": "https://github.com/ponapalt",
+                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ]
+        },
+        {
+            "id": "ponapalt/merry_folklore",
+            "url": "https://github.com/ponapalt/merry_folklore",
+            "title": "merry_folklore",
+            "content_text": "",
+            "summary": "",
+            "date_published": "2026-12-18T11:26:41Z",
+            "date_modified": "2026-12-18T12:11:44Z",
+            "authors": [
+                {
+                    "name": "ponapalt",
+                    "url": "https://github.com/ponapalt",
+                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ]
+        },
+        {
+            "id": "ponapalt/mobilemaster",
+            "url": "https://github.com/ponapalt/mobilemaster",
+            "title": "mobilemaster",
+            "content_text": "",
+            "summary": "",
+            "date_published": "2026-12-18T07:11:28Z",
+            "date_modified": "2026-12-18T08:11:10Z",
+            "authors": [
+                {
+                    "name": "ponapalt",
+                    "url": "https://github.com/ponapalt",
+                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ]
+        },
+        {
+            "id": "ponapalt/ponapalt-ghost",
+            "url": "https://github.com/ponapalt/ponapalt-ghost",
+            "title": "ponapalt-ghost",
+            "content_text": "",
+            "summary": "",
+            "date_published": "2026-12-18T06:53:56Z",
+            "date_modified": "2026-12-18T08:10:43Z",
+            "authors": [
+                {
+                    "name": "ponapalt",
+                    "url": "https://github.com/ponapalt",
+                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ]
+        },
+        {
             "id": "ponapalt/emily4",
             "url": "https://github.com/ponapalt/emily4",
             "title": "emily4",
             "content_text": "",
             "summary": "",
             "date_published": "2026-12-18T04:51:08Z",
-            "date_modified": "2026-12-18T05:42:28Z",
+            "date_modified": "2026-12-18T07:10:09Z",
             "authors": [
                 {
                     "name": "ponapalt",
