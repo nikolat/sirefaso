@@ -12,16 +12,7 @@
     <category>shiori</category>
     <dc:creator>ekicyou</dc:creator>
     <guid isPermaLink="false">ekicyou/pasta</guid>
-    <pubDate>Sat, 19 Dec 2026 09:57:14 +0900</pubDate>
-</item>
-<item>
-    <title>yaya-dic</title>
-    <link>https://github.com/YAYA-shiori/yaya-dic</link>
-    <description>YAYA向けシステム辞書＆あやりりすのリポジトリです。別プロジェクトに分離し参照しやすくしました。</description>
-    <category>shiori</category>
-    <dc:creator>YAYA-shiori</dc:creator>
-    <guid isPermaLink="false">YAYA-shiori/yaya-dic</guid>
-    <pubDate>Fri, 18 Dec 2026 12:47:54 +0900</pubDate>
+    <pubDate>Sat, 19 Dec 2026 13:08:34 +0900</pubDate>
 </item>
 <item>
     <title>yaya-shiori</title>
@@ -31,6 +22,15 @@
     <dc:creator>YAYA-shiori</dc:creator>
     <guid isPermaLink="false">YAYA-shiori/yaya-shiori</guid>
     <pubDate>Sat, 19 Dec 2026 09:51:35 +0900</pubDate>
+</item>
+<item>
+    <title>yaya-dic</title>
+    <link>https://github.com/YAYA-shiori/yaya-dic</link>
+    <description>YAYA向けシステム辞書＆あやりりすのリポジトリです。別プロジェクトに分離し参照しやすくしました。</description>
+    <category>shiori</category>
+    <dc:creator>YAYA-shiori</dc:creator>
+    <guid isPermaLink="false">YAYA-shiori/yaya-dic</guid>
+    <pubDate>Fri, 18 Dec 2026 12:47:54 +0900</pubDate>
 </item>
 <item>
     <title>kawari</title>
