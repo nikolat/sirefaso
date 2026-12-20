@@ -12,7 +12,7 @@
             "content_text": "",
             "summary": "That the one?",
             "date_published": "2026-02-14T01:23:18Z",
-            "date_modified": "2026-12-19T23:47:53Z",
+            "date_modified": "2026-12-20T06:31:59Z",
             "authors": [
                 {
                     "name": "ekicyou",
@@ -25,6 +25,50 @@
                 "sirefaso",
                 "ukagaka",
                 "ukagaka-baseware"
+            ]
+        },
+        {
+            "id": "Tatakinov/ninixw",
+            "url": "https://github.com/Tatakinov/ninixw",
+            "title": "ninixw",
+            "content_text": "",
+            "summary": "An ukagaka baseware inspired by ninix-kagari",
+            "date_published": "2026-10-21T12:38:54Z",
+            "date_modified": "2026-12-20T01:30:41Z",
+            "authors": [
+                {
+                    "name": "Tatakinov",
+                    "url": "https://github.com/Tatakinov",
+                    "avatar": "https://avatars.githubusercontent.com/u/75240817?v=4"
+                }
+            ],
+            "tags": [
+                "desktop-pet",
+                "sirefaso",
+                "ukagaka",
+                "ukagaka-baseware"
+            ]
+        },
+        {
+            "id": "ponapalt/claudia",
+            "url": "https://github.com/ponapalt/claudia",
+            "title": "claudia",
+            "content_text": "",
+            "summary": "",
+            "date_published": "2026-09-19T08:39:56Z",
+            "date_modified": "2026-12-20T01:28:22Z",
+            "authors": [
+                {
+                    "name": "ponapalt",
+                    "url": "https://github.com/ponapalt",
+                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
             ]
         },
         {
@@ -395,28 +439,6 @@
             ]
         },
         {
-            "id": "Tatakinov/ninixw",
-            "url": "https://github.com/Tatakinov/ninixw",
-            "title": "ninixw",
-            "content_text": "",
-            "summary": "An ukagaka baseware inspired by ninix-kagari",
-            "date_published": "2026-10-21T12:38:54Z",
-            "date_modified": "2026-12-17T12:27:57Z",
-            "authors": [
-                {
-                    "name": "Tatakinov",
-                    "url": "https://github.com/Tatakinov",
-                    "avatar": "https://avatars.githubusercontent.com/u/75240817?v=4"
-                }
-            ],
-            "tags": [
-                "desktop-pet",
-                "sirefaso",
-                "ukagaka",
-                "ukagaka-baseware"
-            ]
-        },
-        {
             "id": "ukatech/ukadoc-ssp",
             "url": "https://github.com/ukatech/ukadoc-ssp",
             "title": "ukadoc-ssp",
@@ -472,28 +494,6 @@
                     "name": "syobocat",
                     "url": "https://github.com/syobocat",
                     "avatar": "https://avatars.githubusercontent.com/u/46315199?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "sosiremi",
-                "ukagaka",
-                "ukagaka-ghost"
-            ]
-        },
-        {
-            "id": "ponapalt/claudia",
-            "url": "https://github.com/ponapalt/claudia",
-            "title": "claudia",
-            "content_text": "",
-            "summary": "",
-            "date_published": "2026-09-19T08:39:56Z",
-            "date_modified": "2026-12-13T23:58:12Z",
-            "authors": [
-                {
-                    "name": "ponapalt",
-                    "url": "https://github.com/ponapalt",
-                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
                 }
             ],
             "tags": [

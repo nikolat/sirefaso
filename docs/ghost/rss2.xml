@@ -6,6 +6,15 @@
 <description>GitHubで公開されている伺か関連アプリの更新情報を一覧表示する</description>
 <atom:link href="https://nikolat.github.io/sirefaso/ghost/rss2.xml" rel="self" type="application/rss+xml" />
 <item>
+    <title>claudia</title>
+    <link>https://github.com/ponapalt/claudia</link>
+    <description></description>
+    <category>ghost</category>
+    <dc:creator>ponapalt</dc:creator>
+    <guid isPermaLink="false">ponapalt/claudia</guid>
+    <pubDate>Sun, 20 Dec 2026 10:28:22 +0900</pubDate>
+</item>
+<item>
     <title>slapstick_navy_base</title>
     <link>https://github.com/ponapalt/slapstick_navy_base</link>
     <description></description>
@@ -94,15 +103,6 @@
     <dc:creator>syobocat</dc:creator>
     <guid isPermaLink="false">syobocat/ukagaka_zig_demo</guid>
     <pubDate>Mon, 14 Dec 2026 22:55:03 +0900</pubDate>
-</item>
-<item>
-    <title>claudia</title>
-    <link>https://github.com/ponapalt/claudia</link>
-    <description></description>
-    <category>ghost</category>
-    <dc:creator>ponapalt</dc:creator>
-    <guid isPermaLink="false">ponapalt/claudia</guid>
-    <pubDate>Mon, 14 Dec 2026 08:58:12 +0900</pubDate>
 </item>
 <item>
     <title>the_Cassini_Division</title>
