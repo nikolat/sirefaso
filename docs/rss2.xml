@@ -6,13 +6,13 @@
 <description>GitHubで公開されている伺か関連アプリの更新情報を一覧表示する</description>
 <atom:link href="https://nikolat.github.io/sirefaso/rss2.xml" rel="self" type="application/rss+xml" />
 <item>
-    <title>areka</title>
-    <link>https://github.com/ekicyou/areka</link>
-    <description>That the one?</description>
+    <title>Utatane</title>
+    <link>https://github.com/opera7133/Utatane</link>
+    <description>macOS向け伺か互換ベースウェア / Ukagaka-compatible base software for macOS</description>
     <category>baseware</category>
-    <dc:creator>ekicyou</dc:creator>
-    <guid isPermaLink="false">ekicyou/areka</guid>
-    <pubDate>Sun, 20 Dec 2026 15:31:59 +0900</pubDate>
+    <dc:creator>opera7133</dc:creator>
+    <guid isPermaLink="false">opera7133/Utatane</guid>
+    <pubDate>Sun, 20 Dec 2026 21:31:23 +0900</pubDate>
 </item>
 <item>
     <title>ninixw</title>
@@ -21,7 +21,25 @@
     <category>baseware</category>
     <dc:creator>Tatakinov</dc:creator>
     <guid isPermaLink="false">Tatakinov/ninixw</guid>
-    <pubDate>Sun, 20 Dec 2026 10:30:41 +0900</pubDate>
+    <pubDate>Sun, 20 Dec 2026 17:25:11 +0900</pubDate>
+</item>
+<item>
+    <title>areka</title>
+    <link>https://github.com/ekicyou/areka</link>
+    <description>That the one?</description>
+    <category>baseware</category>
+    <dc:creator>ekicyou</dc:creator>
+    <guid isPermaLink="false">ekicyou/areka</guid>
+    <pubDate>Sun, 20 Dec 2026 16:24:34 +0900</pubDate>
+</item>
+<item>
+    <title>pasta</title>
+    <link>https://github.com/ekicyou/pasta</link>
+    <description>Memories of pasta twine together—now and then a knot, yet always a delight.</description>
+    <category>shiori</category>
+    <dc:creator>ekicyou</dc:creator>
+    <guid isPermaLink="false">ekicyou/pasta</guid>
+    <pubDate>Sun, 20 Dec 2026 15:59:16 +0900</pubDate>
 </item>
 <item>
     <title>claudia</title>
@@ -33,15 +51,6 @@
     <pubDate>Sun, 20 Dec 2026 10:28:22 +0900</pubDate>
 </item>
 <item>
-    <title>Utatane</title>
-    <link>https://github.com/opera7133/Utatane</link>
-    <description>macOS向け伺か互換ベースウェア / Ukagaka-compatible base software for macOS</description>
-    <category>baseware</category>
-    <dc:creator>opera7133</dc:creator>
-    <guid isPermaLink="false">opera7133/Utatane</guid>
-    <pubDate>Sat, 19 Dec 2026 22:11:50 +0900</pubDate>
-</item>
-<item>
     <title>nanai-android-mascot</title>
     <link>https://github.com/nanaisisi/nanai-android-mascot</link>
     <description></description>
@@ -49,15 +58,6 @@
     <dc:creator>nanaisisi</dc:creator>
     <guid isPermaLink="false">nanaisisi/nanai-android-mascot</guid>
     <pubDate>Sat, 19 Dec 2026 22:03:41 +0900</pubDate>
-</item>
-<item>
-    <title>pasta</title>
-    <link>https://github.com/ekicyou/pasta</link>
-    <description>Memories of pasta twine together—now and then a knot, yet always a delight.</description>
-    <category>shiori</category>
-    <dc:creator>ekicyou</dc:creator>
-    <guid isPermaLink="false">ekicyou/pasta</guid>
-    <pubDate>Sat, 19 Dec 2026 21:46:30 +0900</pubDate>
 </item>
 <item>
     <title>yaya-shiori</title>
