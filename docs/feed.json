@@ -6,6 +6,50 @@
     "description": "GitHubで公開されている伺か関連アプリの更新情報を一覧表示する",
     "items": [
         {
+            "id": "Tatakinov/ninixw",
+            "url": "https://github.com/Tatakinov/ninixw",
+            "title": "ninixw",
+            "content_text": "",
+            "summary": "An ukagaka baseware inspired by ninix-kagari",
+            "date_published": "2026-10-21T12:38:54Z",
+            "date_modified": "2026-12-25T13:56:35Z",
+            "authors": [
+                {
+                    "name": "Tatakinov",
+                    "url": "https://github.com/Tatakinov",
+                    "avatar": "https://avatars.githubusercontent.com/u/75240817?v=4"
+                }
+            ],
+            "tags": [
+                "desktop-pet",
+                "sirefaso",
+                "ukagaka",
+                "ukagaka-baseware"
+            ]
+        },
+        {
+            "id": "ekicyou/areka",
+            "url": "https://github.com/ekicyou/areka",
+            "title": "areka",
+            "content_text": "",
+            "summary": "That the one?",
+            "date_published": "2026-02-14T01:23:18Z",
+            "date_modified": "2026-12-25T12:21:32Z",
+            "authors": [
+                {
+                    "name": "ekicyou",
+                    "url": "https://github.com/ekicyou",
+                    "avatar": "https://avatars.githubusercontent.com/u/2337830?v=4"
+                }
+            ],
+            "tags": [
+                "areka",
+                "sirefaso",
+                "ukagaka",
+                "ukagaka-baseware"
+            ]
+        },
+        {
             "id": "ponapalt/claudia",
             "url": "https://github.com/ponapalt/claudia",
             "title": "claudia",
@@ -25,28 +69,6 @@
                 "sosiremi",
                 "ukagaka",
                 "ukagaka-ghost"
-            ]
-        },
-        {
-            "id": "ekicyou/areka",
-            "url": "https://github.com/ekicyou/areka",
-            "title": "areka",
-            "content_text": "",
-            "summary": "That the one?",
-            "date_published": "2026-02-14T01:23:18Z",
-            "date_modified": "2026-12-25T05:08:55Z",
-            "authors": [
-                {
-                    "name": "ekicyou",
-                    "url": "https://github.com/ekicyou",
-                    "avatar": "https://avatars.githubusercontent.com/u/2337830?v=4"
-                }
-            ],
-            "tags": [
-                "areka",
-                "sirefaso",
-                "ukagaka",
-                "ukagaka-baseware"
             ]
         },
         {
@@ -112,28 +134,6 @@
                 "sirefaso",
                 "ukagaka",
                 "ukagaka-shiori"
-            ]
-        },
-        {
-            "id": "Tatakinov/ninixw",
-            "url": "https://github.com/Tatakinov/ninixw",
-            "title": "ninixw",
-            "content_text": "",
-            "summary": "An ukagaka baseware inspired by ninix-kagari",
-            "date_published": "2026-10-21T12:38:54Z",
-            "date_modified": "2026-12-23T12:50:42Z",
-            "authors": [
-                {
-                    "name": "Tatakinov",
-                    "url": "https://github.com/Tatakinov",
-                    "avatar": "https://avatars.githubusercontent.com/u/75240817?v=4"
-                }
-            ],
-            "tags": [
-                "desktop-pet",
-                "sirefaso",
-                "ukagaka",
-                "ukagaka-baseware"
             ]
         },
         {
