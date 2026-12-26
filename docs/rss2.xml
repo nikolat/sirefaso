@@ -12,16 +12,16 @@
     <category>baseware</category>
     <dc:creator>ekicyou</dc:creator>
     <guid isPermaLink="false">ekicyou/areka</guid>
-    <pubDate>Sat, 26 Dec 2026 16:10:58 +0900</pubDate>
+    <pubDate>Sat, 26 Dec 2026 23:05:33 +0900</pubDate>
 </item>
 <item>
-    <title>ninixw</title>
-    <link>https://github.com/Tatakinov/ninixw</link>
-    <description>An ukagaka baseware inspired by ninix-kagari</description>
-    <category>baseware</category>
-    <dc:creator>Tatakinov</dc:creator>
-    <guid isPermaLink="false">Tatakinov/ninixw</guid>
-    <pubDate>Sat, 26 Dec 2026 16:16:34 +0900</pubDate>
+    <title>ukadoc-spec</title>
+    <link>https://github.com/ukatech/ukadoc-spec</link>
+    <description>Ukagaka Spec Repo</description>
+    <category>spec</category>
+    <dc:creator>ukatech</dc:creator>
+    <guid isPermaLink="false">ukatech/ukadoc-spec</guid>
+    <pubDate>Sat, 26 Dec 2026 21:02:39 +0900</pubDate>
 </item>
 <item>
     <title>claudia</title>
@@ -30,7 +30,25 @@
     <category>ghost</category>
     <dc:creator>ponapalt</dc:creator>
     <guid isPermaLink="false">ponapalt/claudia</guid>
-    <pubDate>Fri, 25 Dec 2026 14:29:35 +0900</pubDate>
+    <pubDate>Sat, 26 Dec 2026 20:18:01 +0900</pubDate>
+</item>
+<item>
+    <title>stampcollection</title>
+    <link>https://github.com/YAYA-shiori/stampcollection</link>
+    <description>プラグイン「スタンプ帳」</description>
+    <category>plugin</category>
+    <dc:creator>YAYA-shiori</dc:creator>
+    <guid isPermaLink="false">YAYA-shiori/stampcollection</guid>
+    <pubDate>Sat, 26 Dec 2026 20:07:57 +0900</pubDate>
+</item>
+<item>
+    <title>ninixw</title>
+    <link>https://github.com/Tatakinov/ninixw</link>
+    <description>An ukagaka baseware inspired by ninix-kagari</description>
+    <category>baseware</category>
+    <dc:creator>Tatakinov</dc:creator>
+    <guid isPermaLink="false">Tatakinov/ninixw</guid>
+    <pubDate>Sat, 26 Dec 2026 23:43:28 +0900</pubDate>
 </item>
 <item>
     <title>Utatane</title>
@@ -40,15 +58,6 @@
     <dc:creator>opera7133</dc:creator>
     <guid isPermaLink="false">opera7133/Utatane</guid>
     <pubDate>Thu, 24 Dec 2026 23:16:09 +0900</pubDate>
-</item>
-<item>
-    <title>ukadoc-spec</title>
-    <link>https://github.com/ukatech/ukadoc-spec</link>
-    <description>Ukagaka Spec Repo</description>
-    <category>spec</category>
-    <dc:creator>ukatech</dc:creator>
-    <guid isPermaLink="false">ukatech/ukadoc-spec</guid>
-    <pubDate>Thu, 24 Dec 2026 16:14:27 +0900</pubDate>
 </item>
 <item>
     <title>pasta</title>
@@ -760,15 +769,6 @@
     <dc:creator>ukatech</dc:creator>
     <guid isPermaLink="false">ukatech/ghostdist</guid>
     <pubDate>Tue, 31 Mar 2026 15:42:01 +0900</pubDate>
-</item>
-<item>
-    <title>stampcollection</title>
-    <link>https://github.com/YAYA-shiori/stampcollection</link>
-    <description>プラグイン「スタンプ帳」</description>
-    <category>plugin</category>
-    <dc:creator>YAYA-shiori</dc:creator>
-    <guid isPermaLink="false">YAYA-shiori/stampcollection</guid>
-    <pubDate>Mon, 30 Mar 2026 10:27:43 +0900</pubDate>
 </item>
 <item>
     <title>FortuneTeller_FiniteSeaslugTheorem</title>
