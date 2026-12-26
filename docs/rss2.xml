@@ -12,7 +12,16 @@
     <category>baseware</category>
     <dc:creator>ekicyou</dc:creator>
     <guid isPermaLink="false">ekicyou/areka</guid>
-    <pubDate>Sat, 26 Dec 2026 23:05:33 +0900</pubDate>
+    <pubDate>Sun, 27 Dec 2026 01:26:16 +0900</pubDate>
+</item>
+<item>
+    <title>ninixw</title>
+    <link>https://github.com/Tatakinov/ninixw</link>
+    <description>An ukagaka baseware inspired by ninix-kagari</description>
+    <category>baseware</category>
+    <dc:creator>Tatakinov</dc:creator>
+    <guid isPermaLink="false">Tatakinov/ninixw</guid>
+    <pubDate>Sat, 26 Dec 2026 23:43:28 +0900</pubDate>
 </item>
 <item>
     <title>ukadoc-spec</title>
@@ -40,15 +49,6 @@
     <dc:creator>YAYA-shiori</dc:creator>
     <guid isPermaLink="false">YAYA-shiori/stampcollection</guid>
     <pubDate>Sat, 26 Dec 2026 20:07:57 +0900</pubDate>
-</item>
-<item>
-    <title>ninixw</title>
-    <link>https://github.com/Tatakinov/ninixw</link>
-    <description>An ukagaka baseware inspired by ninix-kagari</description>
-    <category>baseware</category>
-    <dc:creator>Tatakinov</dc:creator>
-    <guid isPermaLink="false">Tatakinov/ninixw</guid>
-    <pubDate>Sat, 26 Dec 2026 23:43:28 +0900</pubDate>
 </item>
 <item>
     <title>Utatane</title>
