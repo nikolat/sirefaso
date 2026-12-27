@@ -6,13 +6,34 @@
     "description": "GitHubで公開されている伺か関連アプリの更新情報を一覧表示する",
     "items": [
         {
+            "id": "cronfox/YASSP",
+            "url": "https://github.com/cronfox/YASSP",
+            "title": "YASSP",
+            "content_text": "",
+            "summary": "Yet Another SakuraScript Player, written in Zig, Still Beta.",
+            "date_published": "2026-10-26T14:59:51Z",
+            "date_modified": "2026-12-27T18:19:27Z",
+            "authors": [
+                {
+                    "name": "cronfox",
+                    "url": "https://github.com/cronfox",
+                    "avatar": "https://avatars.githubusercontent.com/u/86996742?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "ukagaka",
+                "ukagaka-baseware"
+            ]
+        },
+        {
             "id": "ekicyou/areka",
             "url": "https://github.com/ekicyou/areka",
             "title": "areka",
             "content_text": "",
             "summary": "That the one?",
             "date_published": "2026-02-14T01:23:18Z",
-            "date_modified": "2026-12-27T13:27:32Z",
+            "date_modified": "2026-12-27T14:11:48Z",
             "authors": [
                 {
                     "name": "ekicyou",
@@ -22,27 +43,6 @@
             ],
             "tags": [
                 "areka",
-                "sirefaso",
-                "ukagaka",
-                "ukagaka-baseware"
-            ]
-        },
-        {
-            "id": "cronfox/YASSP",
-            "url": "https://github.com/cronfox/YASSP",
-            "title": "YASSP",
-            "content_text": "",
-            "summary": "Yet Another SakuraScript Player, written in Zig, Still Beta.",
-            "date_published": "2026-10-26T14:59:51Z",
-            "date_modified": "2026-12-27T09:37:40Z",
-            "authors": [
-                {
-                    "name": "cronfox",
-                    "url": "https://github.com/cronfox",
-                    "avatar": "https://avatars.githubusercontent.com/u/86996742?v=4"
-                }
-            ],
-            "tags": [
                 "sirefaso",
                 "ukagaka",
                 "ukagaka-baseware"

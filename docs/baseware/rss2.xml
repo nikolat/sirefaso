@@ -6,22 +6,22 @@
 <description>GitHubで公開されている伺か関連アプリの更新情報を一覧表示する</description>
 <atom:link href="https://nikolat.github.io/sirefaso/baseware/rss2.xml" rel="self" type="application/rss+xml" />
 <item>
-    <title>areka</title>
-    <link>https://github.com/ekicyou/areka</link>
-    <description>That the one?</description>
-    <category>baseware</category>
-    <dc:creator>ekicyou</dc:creator>
-    <guid isPermaLink="false">ekicyou/areka</guid>
-    <pubDate>Sun, 27 Dec 2026 22:27:32 +0900</pubDate>
-</item>
-<item>
     <title>YASSP</title>
     <link>https://github.com/cronfox/YASSP</link>
     <description>Yet Another SakuraScript Player, written in Zig, Still Beta.</description>
     <category>baseware</category>
     <dc:creator>cronfox</dc:creator>
     <guid isPermaLink="false">cronfox/YASSP</guid>
-    <pubDate>Sun, 27 Dec 2026 18:37:40 +0900</pubDate>
+    <pubDate>Mon, 28 Dec 2026 03:19:27 +0900</pubDate>
+</item>
+<item>
+    <title>areka</title>
+    <link>https://github.com/ekicyou/areka</link>
+    <description>That the one?</description>
+    <category>baseware</category>
+    <dc:creator>ekicyou</dc:creator>
+    <guid isPermaLink="false">ekicyou/areka</guid>
+    <pubDate>Sun, 27 Dec 2026 23:11:48 +0900</pubDate>
 </item>
 <item>
     <title>ninixw</title>
