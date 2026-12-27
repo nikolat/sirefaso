@@ -12,7 +12,16 @@
     <category>baseware</category>
     <dc:creator>ekicyou</dc:creator>
     <guid isPermaLink="false">ekicyou/areka</guid>
-    <pubDate>Sun, 27 Dec 2026 14:18:53 +0900</pubDate>
+    <pubDate>Sun, 27 Dec 2026 22:27:32 +0900</pubDate>
+</item>
+<item>
+    <title>YASSP</title>
+    <link>https://github.com/cronfox/YASSP</link>
+    <description>Yet Another SakuraScript Player, written in Zig, Still Beta.</description>
+    <category>baseware</category>
+    <dc:creator>cronfox</dc:creator>
+    <guid isPermaLink="false">cronfox/YASSP</guid>
+    <pubDate>Sun, 27 Dec 2026 18:37:40 +0900</pubDate>
 </item>
 <item>
     <title>ninixw</title>
