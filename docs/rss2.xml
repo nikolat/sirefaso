@@ -12,7 +12,16 @@
     <category>baseware</category>
     <dc:creator>ekicyou</dc:creator>
     <guid isPermaLink="false">ekicyou/areka</guid>
-    <pubDate>Mon, 28 Dec 2026 10:28:11 +0900</pubDate>
+    <pubDate>Mon, 28 Dec 2026 20:55:31 +0900</pubDate>
+</item>
+<item>
+    <title>YASSP</title>
+    <link>https://github.com/cronfox/YASSP</link>
+    <description>Yet Another SakuraScript Player, written in Zig, Still Beta.</description>
+    <category>baseware</category>
+    <dc:creator>cronfox</dc:creator>
+    <guid isPermaLink="false">cronfox/YASSP</guid>
+    <pubDate>Mon, 28 Dec 2026 13:56:21 +0900</pubDate>
 </item>
 <item>
     <title>claudia</title>
@@ -40,15 +49,6 @@
     <dc:creator>ukatech</dc:creator>
     <guid isPermaLink="false">ukatech/ukadoc-spec</guid>
     <pubDate>Mon, 28 Dec 2026 07:30:03 +0900</pubDate>
-</item>
-<item>
-    <title>YASSP</title>
-    <link>https://github.com/cronfox/YASSP</link>
-    <description>Yet Another SakuraScript Player, written in Zig, Still Beta.</description>
-    <category>baseware</category>
-    <dc:creator>cronfox</dc:creator>
-    <guid isPermaLink="false">cronfox/YASSP</guid>
-    <pubDate>Mon, 28 Dec 2026 04:18:13 +0900</pubDate>
 </item>
 <item>
     <title>quickshiori</title>
