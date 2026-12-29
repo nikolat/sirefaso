@@ -10,9 +10,9 @@
             "url": "https://github.com/nanaisisi/nanai-android-mascot",
             "title": "nanai-android-mascot",
             "content_text": "",
-            "summary": "",
+            "summary": "Ukagaka / SSP-compatible desktop mascot baseware for Windows and Android built with Rust, Tauri v2, and WebAssembly",
             "date_published": "2025-04-20T10:52:18Z",
-            "date_modified": "2026-12-28T18:47:06Z",
+            "date_modified": "2026-12-29T13:32:16Z",
             "authors": [
                 {
                     "name": "nanaisisi",

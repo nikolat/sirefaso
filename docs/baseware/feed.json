@@ -12,7 +12,7 @@
             "content_text": "",
             "summary": "That the one?",
             "date_published": "2026-02-14T01:23:18Z",
-            "date_modified": "2026-12-29T04:11:29Z",
+            "date_modified": "2026-12-29T10:16:52Z",
             "authors": [
                 {
                     "name": "ekicyou",
@@ -32,9 +32,9 @@
             "url": "https://github.com/nanaisisi/nanai-android-mascot",
             "title": "nanai-android-mascot",
             "content_text": "",
-            "summary": "",
+            "summary": "Ukagaka / SSP-compatible desktop mascot baseware for Windows and Android built with Rust, Tauri v2, and WebAssembly",
             "date_published": "2025-04-20T10:52:18Z",
-            "date_modified": "2026-12-28T18:47:06Z",
+            "date_modified": "2026-12-29T13:32:16Z",
             "authors": [
                 {
                     "name": "nanaisisi",
@@ -54,7 +54,7 @@
             "content_text": "",
             "summary": "Yet Another SakuraScript Player, written in Zig, Still Beta.",
             "date_published": "2026-10-26T14:59:51Z",
-            "date_modified": "2026-12-29T04:36:15Z",
+            "date_modified": "2026-12-29T12:50:56Z",
             "authors": [
                 {
                     "name": "cronfox",

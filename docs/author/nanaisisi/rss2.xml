@@ -8,11 +8,11 @@
 <item>
     <title>nanai-android-mascot</title>
     <link>https://github.com/nanaisisi/nanai-android-mascot</link>
-    <description></description>
+    <description>Ukagaka / SSP-compatible desktop mascot baseware for Windows and Android built with Rust, Tauri v2, and WebAssembly</description>
     <category>baseware</category>
     <dc:creator>nanaisisi</dc:creator>
     <guid isPermaLink="false">nanaisisi/nanai-android-mascot</guid>
-    <pubDate>Tue, 29 Dec 2026 03:47:06 +0900</pubDate>
+    <pubDate>Tue, 29 Dec 2026 22:32:16 +0900</pubDate>
 </item>
 </channel>
 </rss>

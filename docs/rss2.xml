@@ -6,31 +6,31 @@
 <description>GitHubで公開されている伺か関連アプリの更新情報を一覧表示する</description>
 <atom:link href="https://nikolat.github.io/sirefaso/rss2.xml" rel="self" type="application/rss+xml" />
 <item>
-    <title>areka</title>
-    <link>https://github.com/ekicyou/areka</link>
-    <description>That the one?</description>
-    <category>baseware</category>
-    <dc:creator>ekicyou</dc:creator>
-    <guid isPermaLink="false">ekicyou/areka</guid>
-    <pubDate>Tue, 29 Dec 2026 13:11:29 +0900</pubDate>
-</item>
-<item>
     <title>pasta</title>
     <link>https://github.com/ekicyou/pasta</link>
     <description>Memories of pasta twine together—now and then a knot, yet always a delight.</description>
     <category>shiori</category>
     <dc:creator>ekicyou</dc:creator>
     <guid isPermaLink="false">ekicyou/pasta</guid>
-    <pubDate>Tue, 29 Dec 2026 11:45:36 +0900</pubDate>
+    <pubDate>Tue, 29 Dec 2026 19:17:07 +0900</pubDate>
+</item>
+<item>
+    <title>areka</title>
+    <link>https://github.com/ekicyou/areka</link>
+    <description>That the one?</description>
+    <category>baseware</category>
+    <dc:creator>ekicyou</dc:creator>
+    <guid isPermaLink="false">ekicyou/areka</guid>
+    <pubDate>Tue, 29 Dec 2026 19:16:52 +0900</pubDate>
 </item>
 <item>
     <title>nanai-android-mascot</title>
     <link>https://github.com/nanaisisi/nanai-android-mascot</link>
-    <description></description>
+    <description>Ukagaka / SSP-compatible desktop mascot baseware for Windows and Android built with Rust, Tauri v2, and WebAssembly</description>
     <category>baseware</category>
     <dc:creator>nanaisisi</dc:creator>
     <guid isPermaLink="false">nanaisisi/nanai-android-mascot</guid>
-    <pubDate>Tue, 29 Dec 2026 03:47:06 +0900</pubDate>
+    <pubDate>Tue, 29 Dec 2026 22:32:16 +0900</pubDate>
 </item>
 <item>
     <title>YASSP</title>
@@ -39,7 +39,25 @@
     <category>baseware</category>
     <dc:creator>cronfox</dc:creator>
     <guid isPermaLink="false">cronfox/YASSP</guid>
-    <pubDate>Tue, 29 Dec 2026 13:36:15 +0900</pubDate>
+    <pubDate>Tue, 29 Dec 2026 21:50:56 +0900</pubDate>
+</item>
+<item>
+    <title>ukadoc-ssp</title>
+    <link>https://github.com/ukatech/ukadoc-ssp</link>
+    <description>SSP Help</description>
+    <category>spec</category>
+    <dc:creator>ukatech</dc:creator>
+    <guid isPermaLink="false">ukatech/ukadoc-ssp</guid>
+    <pubDate>Tue, 29 Dec 2026 18:21:46 +0900</pubDate>
+</item>
+<item>
+    <title>ukadoc-spec</title>
+    <link>https://github.com/ukatech/ukadoc-spec</link>
+    <description>Ukagaka Spec Repo</description>
+    <category>spec</category>
+    <dc:creator>ukatech</dc:creator>
+    <guid isPermaLink="false">ukatech/ukadoc-spec</guid>
+    <pubDate>Tue, 29 Dec 2026 18:21:43 +0900</pubDate>
 </item>
 <item>
     <title>claudia</title>
@@ -49,24 +67,6 @@
     <dc:creator>ponapalt</dc:creator>
     <guid isPermaLink="false">ponapalt/claudia</guid>
     <pubDate>Mon, 28 Dec 2026 09:38:20 +0900</pubDate>
-</item>
-<item>
-    <title>ukadoc-ssp</title>
-    <link>https://github.com/ukatech/ukadoc-ssp</link>
-    <description>SSP Help</description>
-    <category>spec</category>
-    <dc:creator>ukatech</dc:creator>
-    <guid isPermaLink="false">ukatech/ukadoc-ssp</guid>
-    <pubDate>Tue, 29 Dec 2026 13:06:26 +0900</pubDate>
-</item>
-<item>
-    <title>ukadoc-spec</title>
-    <link>https://github.com/ukatech/ukadoc-spec</link>
-    <description>Ukagaka Spec Repo</description>
-    <category>spec</category>
-    <dc:creator>ukatech</dc:creator>
-    <guid isPermaLink="false">ukatech/ukadoc-spec</guid>
-    <pubDate>Mon, 28 Dec 2026 07:30:03 +0900</pubDate>
 </item>
 <item>
     <title>quickshiori</title>
