@@ -6,13 +6,35 @@
     "description": "GitHubで公開されている伺か関連アプリの更新情報を一覧表示する",
     "items": [
         {
+            "id": "ekicyou/areka",
+            "url": "https://github.com/ekicyou/areka",
+            "title": "areka",
+            "content_text": "",
+            "summary": "That the one?",
+            "date_published": "2026-02-14T01:23:18Z",
+            "date_modified": "2026-12-30T17:40:59Z",
+            "authors": [
+                {
+                    "name": "ekicyou",
+                    "url": "https://github.com/ekicyou",
+                    "avatar": "https://avatars.githubusercontent.com/u/2337830?v=4"
+                }
+            ],
+            "tags": [
+                "areka",
+                "sirefaso",
+                "ukagaka",
+                "ukagaka-baseware"
+            ]
+        },
+        {
             "id": "cronfox/YASSP",
             "url": "https://github.com/cronfox/YASSP",
             "title": "YASSP",
             "content_text": "",
             "summary": "Yet Another SakuraScript Player, written in Zig, Still Beta.",
             "date_published": "2026-10-26T14:59:51Z",
-            "date_modified": "2026-12-30T03:12:27Z",
+            "date_modified": "2026-12-30T13:11:40Z",
             "authors": [
                 {
                     "name": "cronfox",
@@ -43,28 +65,6 @@
             ],
             "tags": [
                 "sirefaso",
-                "ukagaka-baseware"
-            ]
-        },
-        {
-            "id": "ekicyou/areka",
-            "url": "https://github.com/ekicyou/areka",
-            "title": "areka",
-            "content_text": "",
-            "summary": "That the one?",
-            "date_published": "2026-02-14T01:23:18Z",
-            "date_modified": "2026-12-29T10:16:52Z",
-            "authors": [
-                {
-                    "name": "ekicyou",
-                    "url": "https://github.com/ekicyou",
-                    "avatar": "https://avatars.githubusercontent.com/u/2337830?v=4"
-                }
-            ],
-            "tags": [
-                "areka",
-                "sirefaso",
-                "ukagaka",
                 "ukagaka-baseware"
             ]
         },
