@@ -6,6 +6,87 @@
 <description>GitHubで公開されている伺か関連アプリの更新情報を一覧表示する</description>
 <atom:link href="https://nikolat.github.io/sirefaso/author/lost-nd-xxx/rss2.xml" rel="self" type="application/rss+xml" />
 <item>
+    <title>FortuneTeller_FiniteSeaslugTheorem</title>
+    <link>https://github.com/lost-nd-xxx/FortuneTeller_FiniteSeaslugTheorem</link>
+    <description>伺かゴースト「うみうし占い堂」</description>
+    <category>ghost</category>
+    <dc:creator>lost-nd-xxx</dc:creator>
+    <guid isPermaLink="false">lost-nd-xxx/FortuneTeller_FiniteSeaslugTheorem</guid>
+    <pubDate>Fri, 01 Jan 2027 06:50:25 +0900</pubDate>
+</item>
+<item>
+    <title>yakutai_nashi</title>
+    <link>https://github.com/lost-nd-xxx/yakutai_nashi</link>
+    <description>ゴースト「益体無しの人生だった」</description>
+    <category>ghost</category>
+    <dc:creator>lost-nd-xxx</dc:creator>
+    <guid isPermaLink="false">lost-nd-xxx/yakutai_nashi</guid>
+    <pubDate>Fri, 01 Jan 2027 06:50:22 +0900</pubDate>
+</item>
+<item>
+    <title>YouSaveMe_ILoveYou</title>
+    <link>https://github.com/lost-nd-xxx/YouSaveMe_ILoveYou</link>
+    <description>伺かゴースト「You save me, I love you.」</description>
+    <category>ghost</category>
+    <dc:creator>lost-nd-xxx</dc:creator>
+    <guid isPermaLink="false">lost-nd-xxx/YouSaveMe_ILoveYou</guid>
+    <pubDate>Fri, 01 Jan 2027 06:50:20 +0900</pubDate>
+</item>
+<item>
+    <title>countdown_to_the_end</title>
+    <link>https://github.com/lost-nd-xxx/countdown_to_the_end</link>
+    <description>伺かゴースト「終末までのカウントダウン」</description>
+    <category>ghost</category>
+    <dc:creator>lost-nd-xxx</dc:creator>
+    <guid isPermaLink="false">lost-nd-xxx/countdown_to_the_end</guid>
+    <pubDate>Fri, 01 Jan 2027 06:50:17 +0900</pubDate>
+</item>
+<item>
+    <title>perpetual_whisper</title>
+    <link>https://github.com/lost-nd-xxx/perpetual_whisper</link>
+    <description>伺かゴースト「パペチュアル・ウィスパー」</description>
+    <category>ghost</category>
+    <dc:creator>lost-nd-xxx</dc:creator>
+    <guid isPermaLink="false">lost-nd-xxx/perpetual_whisper</guid>
+    <pubDate>Fri, 01 Jan 2027 06:50:15 +0900</pubDate>
+</item>
+<item>
+    <title>unyu_lunchbox</title>
+    <link>https://github.com/lost-nd-xxx/unyu_lunchbox</link>
+    <description>ゴースト「うにゅうのお弁当箱」</description>
+    <category>ghost</category>
+    <dc:creator>lost-nd-xxx</dc:creator>
+    <guid isPermaLink="false">lost-nd-xxx/unyu_lunchbox</guid>
+    <pubDate>Fri, 01 Jan 2027 06:50:12 +0900</pubDate>
+</item>
+<item>
+    <title>mancala-player-amber</title>
+    <link>https://github.com/lost-nd-xxx/mancala-player-amber</link>
+    <description>うかマンカラをやるこはく - マンカラをやる実装サンプル(里々)兼プレイヤー</description>
+    <category>ghost</category>
+    <dc:creator>lost-nd-xxx</dc:creator>
+    <guid isPermaLink="false">lost-nd-xxx/mancala-player-amber</guid>
+    <pubDate>Fri, 01 Jan 2027 06:50:07 +0900</pubDate>
+</item>
+<item>
+    <title>mancala-player-amethyst</title>
+    <link>https://github.com/lost-nd-xxx/mancala-player-amethyst</link>
+    <description>うかマンカラをやるアメジスト - マンカラをやる実装サンプル(YAYA)兼プレイヤー</description>
+    <category>ghost</category>
+    <dc:creator>lost-nd-xxx</dc:creator>
+    <guid isPermaLink="false">lost-nd-xxx/mancala-player-amethyst</guid>
+    <pubDate>Fri, 01 Jan 2027 06:50:05 +0900</pubDate>
+</item>
+<item>
+    <title>WeatherTimeCapsule</title>
+    <link>https://github.com/lost-nd-xxx/WeatherTimeCapsule</link>
+    <description>天候情報を表示するゴースト</description>
+    <category>ghost</category>
+    <dc:creator>lost-nd-xxx</dc:creator>
+    <guid isPermaLink="false">lost-nd-xxx/WeatherTimeCapsule</guid>
+    <pubDate>Fri, 01 Jan 2027 06:50:02 +0900</pubDate>
+</item>
+<item>
     <title>planarian</title>
     <link>https://github.com/lost-nd-xxx/planarian</link>
     <description>伺かゴースト「プラナリアン」</description>
@@ -30,34 +111,7 @@
     <category>ghost</category>
     <dc:creator>lost-nd-xxx</dc:creator>
     <guid isPermaLink="false">lost-nd-xxx/LilyNovelPlayer</guid>
-    <pubDate>Thu, 31 Dec 2026 06:34:33 +0900</pubDate>
-</item>
-<item>
-    <title>WeatherTimeCapsule</title>
-    <link>https://github.com/lost-nd-xxx/WeatherTimeCapsule</link>
-    <description>天候情報を表示するゴースト</description>
-    <category>ghost</category>
-    <dc:creator>lost-nd-xxx</dc:creator>
-    <guid isPermaLink="false">lost-nd-xxx/WeatherTimeCapsule</guid>
-    <pubDate>Thu, 31 Dec 2026 06:30:11 +0900</pubDate>
-</item>
-<item>
-    <title>mancala-player-amethyst</title>
-    <link>https://github.com/lost-nd-xxx/mancala-player-amethyst</link>
-    <description>うかマンカラをやるアメジスト - マンカラをやる実装サンプル(YAYA)兼プレイヤー</description>
-    <category>ghost</category>
-    <dc:creator>lost-nd-xxx</dc:creator>
-    <guid isPermaLink="false">lost-nd-xxx/mancala-player-amethyst</guid>
-    <pubDate>Thu, 31 Dec 2026 06:29:04 +0900</pubDate>
-</item>
-<item>
-    <title>mancala-player-amber</title>
-    <link>https://github.com/lost-nd-xxx/mancala-player-amber</link>
-    <description>うかマンカラをやるこはく - マンカラをやる実装サンプル(里々)兼プレイヤー</description>
-    <category>ghost</category>
-    <dc:creator>lost-nd-xxx</dc:creator>
-    <guid isPermaLink="false">lost-nd-xxx/mancala-player-amber</guid>
-    <pubDate>Thu, 31 Dec 2026 06:28:58 +0900</pubDate>
+    <pubDate>Fri, 01 Jan 2027 06:50:00 +0900</pubDate>
 </item>
 <item>
     <title>mancala-board-ghost</title>
@@ -66,16 +120,7 @@
     <category>ghost</category>
     <dc:creator>lost-nd-xxx</dc:creator>
     <guid isPermaLink="false">lost-nd-xxx/mancala-board-ghost</guid>
-    <pubDate>Thu, 31 Dec 2026 06:28:56 +0900</pubDate>
-</item>
-<item>
-    <title>unyu_lunchbox</title>
-    <link>https://github.com/lost-nd-xxx/unyu_lunchbox</link>
-    <description>ゴースト「うにゅうのお弁当箱」</description>
-    <category>ghost</category>
-    <dc:creator>lost-nd-xxx</dc:creator>
-    <guid isPermaLink="false">lost-nd-xxx/unyu_lunchbox</guid>
-    <pubDate>Thu, 31 Dec 2026 06:28:43 +0900</pubDate>
+    <pubDate>Fri, 01 Jan 2027 06:50:10 +0900</pubDate>
 </item>
 <item>
     <title>walk_with_unyu</title>
@@ -87,24 +132,6 @@
     <pubDate>Thu, 31 Dec 2026 06:28:33 +0900</pubDate>
 </item>
 <item>
-    <title>perpetual_whisper</title>
-    <link>https://github.com/lost-nd-xxx/perpetual_whisper</link>
-    <description>伺かゴースト「パペチュアル・ウィスパー」</description>
-    <category>ghost</category>
-    <dc:creator>lost-nd-xxx</dc:creator>
-    <guid isPermaLink="false">lost-nd-xxx/perpetual_whisper</guid>
-    <pubDate>Thu, 31 Dec 2026 06:28:32 +0900</pubDate>
-</item>
-<item>
-    <title>countdown_to_the_end</title>
-    <link>https://github.com/lost-nd-xxx/countdown_to_the_end</link>
-    <description>伺かゴースト「終末までのカウントダウン」</description>
-    <category>ghost</category>
-    <dc:creator>lost-nd-xxx</dc:creator>
-    <guid isPermaLink="false">lost-nd-xxx/countdown_to_the_end</guid>
-    <pubDate>Thu, 31 Dec 2026 06:28:25 +0900</pubDate>
-</item>
-<item>
     <title>ukaclock</title>
     <link>https://github.com/lost-nd-xxx/ukaclock</link>
     <description>「うかくろっく」/追加シェル歓迎の時計ゴースト</description>
@@ -112,33 +139,6 @@
     <dc:creator>lost-nd-xxx</dc:creator>
     <guid isPermaLink="false">lost-nd-xxx/ukaclock</guid>
     <pubDate>Thu, 31 Dec 2026 06:28:22 +0900</pubDate>
-</item>
-<item>
-    <title>YouSaveMe_ILoveYou</title>
-    <link>https://github.com/lost-nd-xxx/YouSaveMe_ILoveYou</link>
-    <description>伺かゴースト「You save me, I love you.」</description>
-    <category>ghost</category>
-    <dc:creator>lost-nd-xxx</dc:creator>
-    <guid isPermaLink="false">lost-nd-xxx/YouSaveMe_ILoveYou</guid>
-    <pubDate>Thu, 31 Dec 2026 06:28:17 +0900</pubDate>
-</item>
-<item>
-    <title>yakutai_nashi</title>
-    <link>https://github.com/lost-nd-xxx/yakutai_nashi</link>
-    <description>ゴースト「益体無しの人生だった」</description>
-    <category>ghost</category>
-    <dc:creator>lost-nd-xxx</dc:creator>
-    <guid isPermaLink="false">lost-nd-xxx/yakutai_nashi</guid>
-    <pubDate>Thu, 31 Dec 2026 06:28:09 +0900</pubDate>
-</item>
-<item>
-    <title>FortuneTeller_FiniteSeaslugTheorem</title>
-    <link>https://github.com/lost-nd-xxx/FortuneTeller_FiniteSeaslugTheorem</link>
-    <description>伺かゴースト「うみうし占い堂」</description>
-    <category>ghost</category>
-    <dc:creator>lost-nd-xxx</dc:creator>
-    <guid isPermaLink="false">lost-nd-xxx/FortuneTeller_FiniteSeaslugTheorem</guid>
-    <pubDate>Thu, 31 Dec 2026 06:28:08 +0900</pubDate>
 </item>
 <item>
     <title>LuminousModulation_Radio</title>

@@ -6,6 +6,204 @@
     "description": "GitHubで公開されている伺か関連アプリの更新情報を一覧表示する",
     "items": [
         {
+            "id": "lost-nd-xxx/FortuneTeller_FiniteSeaslugTheorem",
+            "url": "https://github.com/lost-nd-xxx/FortuneTeller_FiniteSeaslugTheorem",
+            "title": "FortuneTeller_FiniteSeaslugTheorem",
+            "content_text": "",
+            "summary": "伺かゴースト「うみうし占い堂」",
+            "date_published": "2026-03-17T12:27:55Z",
+            "date_modified": "2026-12-31T21:50:25Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ]
+        },
+        {
+            "id": "lost-nd-xxx/yakutai_nashi",
+            "url": "https://github.com/lost-nd-xxx/yakutai_nashi",
+            "title": "yakutai_nashi",
+            "content_text": "",
+            "summary": "ゴースト「益体無しの人生だった」",
+            "date_published": "2024-09-13T12:02:11Z",
+            "date_modified": "2026-12-31T21:50:22Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ]
+        },
+        {
+            "id": "lost-nd-xxx/YouSaveMe_ILoveYou",
+            "url": "https://github.com/lost-nd-xxx/YouSaveMe_ILoveYou",
+            "title": "YouSaveMe_ILoveYou",
+            "content_text": "",
+            "summary": "伺かゴースト「You save me, I love you.」",
+            "date_published": "2026-03-17T00:25:47Z",
+            "date_modified": "2026-12-31T21:50:20Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ]
+        },
+        {
+            "id": "lost-nd-xxx/countdown_to_the_end",
+            "url": "https://github.com/lost-nd-xxx/countdown_to_the_end",
+            "title": "countdown_to_the_end",
+            "content_text": "",
+            "summary": "伺かゴースト「終末までのカウントダウン」",
+            "date_published": "2024-12-18T15:26:18Z",
+            "date_modified": "2026-12-31T21:50:17Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ]
+        },
+        {
+            "id": "lost-nd-xxx/perpetual_whisper",
+            "url": "https://github.com/lost-nd-xxx/perpetual_whisper",
+            "title": "perpetual_whisper",
+            "content_text": "",
+            "summary": "伺かゴースト「パペチュアル・ウィスパー」",
+            "date_published": "2026-03-17T00:24:51Z",
+            "date_modified": "2026-12-31T21:50:15Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ]
+        },
+        {
+            "id": "lost-nd-xxx/unyu_lunchbox",
+            "url": "https://github.com/lost-nd-xxx/unyu_lunchbox",
+            "title": "unyu_lunchbox",
+            "content_text": "",
+            "summary": "ゴースト「うにゅうのお弁当箱」",
+            "date_published": "2024-05-18T06:48:45Z",
+            "date_modified": "2026-12-31T21:50:12Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ]
+        },
+        {
+            "id": "lost-nd-xxx/mancala-player-amber",
+            "url": "https://github.com/lost-nd-xxx/mancala-player-amber",
+            "title": "mancala-player-amber",
+            "content_text": "",
+            "summary": "うかマンカラをやるこはく - マンカラをやる実装サンプル(里々)兼プレイヤー",
+            "date_published": "2026-06-26T13:30:52Z",
+            "date_modified": "2026-12-31T21:50:07Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ]
+        },
+        {
+            "id": "lost-nd-xxx/mancala-player-amethyst",
+            "url": "https://github.com/lost-nd-xxx/mancala-player-amethyst",
+            "title": "mancala-player-amethyst",
+            "content_text": "",
+            "summary": "うかマンカラをやるアメジスト - マンカラをやる実装サンプル(YAYA)兼プレイヤー",
+            "date_published": "2026-06-26T13:31:45Z",
+            "date_modified": "2026-12-31T21:50:05Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ]
+        },
+        {
+            "id": "lost-nd-xxx/WeatherTimeCapsule",
+            "url": "https://github.com/lost-nd-xxx/WeatherTimeCapsule",
+            "title": "WeatherTimeCapsule",
+            "content_text": "",
+            "summary": "天候情報を表示するゴースト",
+            "date_published": "2024-05-21T08:20:12Z",
+            "date_modified": "2026-12-31T21:50:02Z",
+            "authors": [
+                {
+                    "name": "lost-nd-xxx",
+                    "url": "https://github.com/lost-nd-xxx",
+                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ]
+        },
+        {
             "id": "lost-nd-xxx/planarian",
             "url": "https://github.com/lost-nd-xxx/planarian",
             "title": "planarian",
@@ -56,73 +254,7 @@
             "content_text": "",
             "summary": "ノベルゲームを作れる枠組み的なゴースト＆シェル＆バルーン",
             "date_published": "2024-05-17T16:44:26Z",
-            "date_modified": "2026-12-30T21:34:33Z",
-            "authors": [
-                {
-                    "name": "lost-nd-xxx",
-                    "url": "https://github.com/lost-nd-xxx",
-                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "sosiremi",
-                "ukagaka",
-                "ukagaka-ghost"
-            ]
-        },
-        {
-            "id": "lost-nd-xxx/WeatherTimeCapsule",
-            "url": "https://github.com/lost-nd-xxx/WeatherTimeCapsule",
-            "title": "WeatherTimeCapsule",
-            "content_text": "",
-            "summary": "天候情報を表示するゴースト",
-            "date_published": "2024-05-21T08:20:12Z",
-            "date_modified": "2026-12-30T21:30:11Z",
-            "authors": [
-                {
-                    "name": "lost-nd-xxx",
-                    "url": "https://github.com/lost-nd-xxx",
-                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "sosiremi",
-                "ukagaka",
-                "ukagaka-ghost"
-            ]
-        },
-        {
-            "id": "lost-nd-xxx/mancala-player-amethyst",
-            "url": "https://github.com/lost-nd-xxx/mancala-player-amethyst",
-            "title": "mancala-player-amethyst",
-            "content_text": "",
-            "summary": "うかマンカラをやるアメジスト - マンカラをやる実装サンプル(YAYA)兼プレイヤー",
-            "date_published": "2026-06-26T13:31:45Z",
-            "date_modified": "2026-12-30T21:29:04Z",
-            "authors": [
-                {
-                    "name": "lost-nd-xxx",
-                    "url": "https://github.com/lost-nd-xxx",
-                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "sosiremi",
-                "ukagaka",
-                "ukagaka-ghost"
-            ]
-        },
-        {
-            "id": "lost-nd-xxx/mancala-player-amber",
-            "url": "https://github.com/lost-nd-xxx/mancala-player-amber",
-            "title": "mancala-player-amber",
-            "content_text": "",
-            "summary": "うかマンカラをやるこはく - マンカラをやる実装サンプル(里々)兼プレイヤー",
-            "date_published": "2026-06-26T13:30:52Z",
-            "date_modified": "2026-12-30T21:28:58Z",
+            "date_modified": "2026-12-31T21:50:00Z",
             "authors": [
                 {
                     "name": "lost-nd-xxx",
@@ -144,29 +276,7 @@
             "content_text": "",
             "summary": "うかマンカラ - マンカラをやる台ゴースト",
             "date_published": "2026-06-15T22:35:40Z",
-            "date_modified": "2026-12-30T21:28:56Z",
-            "authors": [
-                {
-                    "name": "lost-nd-xxx",
-                    "url": "https://github.com/lost-nd-xxx",
-                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "sosiremi",
-                "ukagaka",
-                "ukagaka-ghost"
-            ]
-        },
-        {
-            "id": "lost-nd-xxx/unyu_lunchbox",
-            "url": "https://github.com/lost-nd-xxx/unyu_lunchbox",
-            "title": "unyu_lunchbox",
-            "content_text": "",
-            "summary": "ゴースト「うにゅうのお弁当箱」",
-            "date_published": "2024-05-18T06:48:45Z",
-            "date_modified": "2026-12-30T21:28:43Z",
+            "date_modified": "2026-12-31T21:50:10Z",
             "authors": [
                 {
                     "name": "lost-nd-xxx",
@@ -204,50 +314,6 @@
             ]
         },
         {
-            "id": "lost-nd-xxx/perpetual_whisper",
-            "url": "https://github.com/lost-nd-xxx/perpetual_whisper",
-            "title": "perpetual_whisper",
-            "content_text": "",
-            "summary": "伺かゴースト「パペチュアル・ウィスパー」",
-            "date_published": "2026-03-17T00:24:51Z",
-            "date_modified": "2026-12-30T21:28:32Z",
-            "authors": [
-                {
-                    "name": "lost-nd-xxx",
-                    "url": "https://github.com/lost-nd-xxx",
-                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "sosiremi",
-                "ukagaka",
-                "ukagaka-ghost"
-            ]
-        },
-        {
-            "id": "lost-nd-xxx/countdown_to_the_end",
-            "url": "https://github.com/lost-nd-xxx/countdown_to_the_end",
-            "title": "countdown_to_the_end",
-            "content_text": "",
-            "summary": "伺かゴースト「終末までのカウントダウン」",
-            "date_published": "2024-12-18T15:26:18Z",
-            "date_modified": "2026-12-30T21:28:25Z",
-            "authors": [
-                {
-                    "name": "lost-nd-xxx",
-                    "url": "https://github.com/lost-nd-xxx",
-                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "sosiremi",
-                "ukagaka",
-                "ukagaka-ghost"
-            ]
-        },
-        {
             "id": "lost-nd-xxx/ukaclock",
             "url": "https://github.com/lost-nd-xxx/ukaclock",
             "title": "ukaclock",
@@ -255,72 +321,6 @@
             "summary": "「うかくろっく」/追加シェル歓迎の時計ゴースト",
             "date_published": "2026-10-19T14:05:07Z",
             "date_modified": "2026-12-30T21:28:22Z",
-            "authors": [
-                {
-                    "name": "lost-nd-xxx",
-                    "url": "https://github.com/lost-nd-xxx",
-                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "sosiremi",
-                "ukagaka",
-                "ukagaka-ghost"
-            ]
-        },
-        {
-            "id": "lost-nd-xxx/YouSaveMe_ILoveYou",
-            "url": "https://github.com/lost-nd-xxx/YouSaveMe_ILoveYou",
-            "title": "YouSaveMe_ILoveYou",
-            "content_text": "",
-            "summary": "伺かゴースト「You save me, I love you.」",
-            "date_published": "2026-03-17T00:25:47Z",
-            "date_modified": "2026-12-30T21:28:17Z",
-            "authors": [
-                {
-                    "name": "lost-nd-xxx",
-                    "url": "https://github.com/lost-nd-xxx",
-                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "sosiremi",
-                "ukagaka",
-                "ukagaka-ghost"
-            ]
-        },
-        {
-            "id": "lost-nd-xxx/yakutai_nashi",
-            "url": "https://github.com/lost-nd-xxx/yakutai_nashi",
-            "title": "yakutai_nashi",
-            "content_text": "",
-            "summary": "ゴースト「益体無しの人生だった」",
-            "date_published": "2024-09-13T12:02:11Z",
-            "date_modified": "2026-12-30T21:28:09Z",
-            "authors": [
-                {
-                    "name": "lost-nd-xxx",
-                    "url": "https://github.com/lost-nd-xxx",
-                    "avatar": "https://avatars.githubusercontent.com/u/31817751?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "sosiremi",
-                "ukagaka",
-                "ukagaka-ghost"
-            ]
-        },
-        {
-            "id": "lost-nd-xxx/FortuneTeller_FiniteSeaslugTheorem",
-            "url": "https://github.com/lost-nd-xxx/FortuneTeller_FiniteSeaslugTheorem",
-            "title": "FortuneTeller_FiniteSeaslugTheorem",
-            "content_text": "",
-            "summary": "伺かゴースト「うみうし占い堂」",
-            "date_published": "2026-03-17T12:27:55Z",
-            "date_modified": "2026-12-30T21:28:08Z",
             "authors": [
                 {
                     "name": "lost-nd-xxx",
