@@ -6,6 +6,50 @@
     "description": "GitHubで公開されている伺か関連アプリの更新情報を一覧表示する",
     "items": [
         {
+            "id": "ponapalt/bonsyou",
+            "url": "https://github.com/ponapalt/bonsyou",
+            "title": "bonsyou",
+            "content_text": "",
+            "summary": "デスクトップに、鐘を置きます。伺か（SSP）用のゴースト。",
+            "date_published": "2026-12-02T22:59:40Z",
+            "date_modified": "2026-12-31T06:29:16Z",
+            "authors": [
+                {
+                    "name": "ponapalt",
+                    "url": "https://github.com/ponapalt",
+                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ]
+        },
+        {
+            "id": "ekicyou/areka",
+            "url": "https://github.com/ekicyou/areka",
+            "title": "areka",
+            "content_text": "",
+            "summary": "That the one?",
+            "date_published": "2026-02-14T01:23:18Z",
+            "date_modified": "2026-12-31T06:49:30Z",
+            "authors": [
+                {
+                    "name": "ekicyou",
+                    "url": "https://github.com/ekicyou",
+                    "avatar": "https://avatars.githubusercontent.com/u/2337830?v=4"
+                }
+            ],
+            "tags": [
+                "areka",
+                "sirefaso",
+                "ukagaka",
+                "ukagaka-baseware"
+            ]
+        },
+        {
             "id": "lost-nd-xxx/planarian",
             "url": "https://github.com/lost-nd-xxx/planarian",
             "title": "planarian",
@@ -445,28 +489,6 @@
             ]
         },
         {
-            "id": "ekicyou/areka",
-            "url": "https://github.com/ekicyou/areka",
-            "title": "areka",
-            "content_text": "",
-            "summary": "That the one?",
-            "date_published": "2026-02-14T01:23:18Z",
-            "date_modified": "2026-12-30T17:40:59Z",
-            "authors": [
-                {
-                    "name": "ekicyou",
-                    "url": "https://github.com/ekicyou",
-                    "avatar": "https://avatars.githubusercontent.com/u/2337830?v=4"
-                }
-            ],
-            "tags": [
-                "areka",
-                "sirefaso",
-                "ukagaka",
-                "ukagaka-baseware"
-            ]
-        },
-        {
             "id": "cronfox/YASSP",
             "url": "https://github.com/cronfox/YASSP",
             "title": "YASSP",
@@ -507,30 +529,6 @@
                 "sosiremi",
                 "ukagaka",
                 "ukagaka-ghost"
-            ]
-        },
-        {
-            "id": "ponapalt/bonsyou",
-            "url": "https://github.com/ponapalt/bonsyou",
-            "title": "bonsyou",
-            "content_text": "",
-            "summary": "デスクトップに、鐘を置きます。伺か（SSP）用のゴースト。",
-            "date_published": "2026-12-02T22:59:40Z",
-            "date_modified": "2026-12-29T21:22:13Z",
-            "authors": [
-                {
-                    "name": "ponapalt",
-                    "url": "https://github.com/ponapalt",
-                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "sosiremi",
-                "ssp",
-                "ukagaka",
-                "ukagaka-ghost",
-                "yaya"
             ]
         },
         {

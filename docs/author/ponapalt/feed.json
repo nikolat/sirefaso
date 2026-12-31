@@ -6,6 +6,28 @@
     "description": "GitHubで公開されている伺か関連アプリの更新情報を一覧表示する",
     "items": [
         {
+            "id": "ponapalt/bonsyou",
+            "url": "https://github.com/ponapalt/bonsyou",
+            "title": "bonsyou",
+            "content_text": "",
+            "summary": "デスクトップに、鐘を置きます。伺か（SSP）用のゴースト。",
+            "date_published": "2026-12-02T22:59:40Z",
+            "date_modified": "2026-12-31T06:29:16Z",
+            "authors": [
+                {
+                    "name": "ponapalt",
+                    "url": "https://github.com/ponapalt",
+                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "sosiremi",
+                "ukagaka",
+                "ukagaka-ghost"
+            ]
+        },
+        {
             "id": "ponapalt/ponapalt-ghost",
             "url": "https://github.com/ponapalt/ponapalt-ghost",
             "title": "ponapalt-ghost",
@@ -25,30 +47,6 @@
                 "sosiremi",
                 "ukagaka",
                 "ukagaka-ghost"
-            ]
-        },
-        {
-            "id": "ponapalt/bonsyou",
-            "url": "https://github.com/ponapalt/bonsyou",
-            "title": "bonsyou",
-            "content_text": "",
-            "summary": "デスクトップに、鐘を置きます。伺か（SSP）用のゴースト。",
-            "date_published": "2026-12-02T22:59:40Z",
-            "date_modified": "2026-12-29T21:22:13Z",
-            "authors": [
-                {
-                    "name": "ponapalt",
-                    "url": "https://github.com/ponapalt",
-                    "avatar": "https://avatars.githubusercontent.com/u/83973?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "sosiremi",
-                "ssp",
-                "ukagaka",
-                "ukagaka-ghost",
-                "yaya"
             ]
         },
         {
