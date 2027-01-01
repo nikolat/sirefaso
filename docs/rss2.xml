@@ -12,7 +12,25 @@
     <category>baseware</category>
     <dc:creator>ekicyou</dc:creator>
     <guid isPermaLink="false">ekicyou/areka</guid>
-    <pubDate>Fri, 01 Jan 2027 10:58:35 +0900</pubDate>
+    <pubDate>Fri, 01 Jan 2027 17:33:18 +0900</pubDate>
+</item>
+<item>
+    <title>YASSP</title>
+    <link>https://github.com/cronfox/YASSP</link>
+    <description>Yet Another SakuraScript Player, written in Zig, Still Beta.</description>
+    <category>baseware</category>
+    <dc:creator>cronfox</dc:creator>
+    <guid isPermaLink="false">cronfox/YASSP</guid>
+    <pubDate>Fri, 01 Jan 2027 15:38:01 +0900</pubDate>
+</item>
+<item>
+    <title>pasta</title>
+    <link>https://github.com/ekicyou/pasta</link>
+    <description>Memories of pasta twine together—now and then a knot, yet always a delight.</description>
+    <category>shiori</category>
+    <dc:creator>ekicyou</dc:creator>
+    <guid isPermaLink="false">ekicyou/pasta</guid>
+    <pubDate>Fri, 01 Jan 2027 12:20:09 +0900</pubDate>
 </item>
 <item>
     <title>a-wish-may-be-a-star</title>
@@ -229,15 +247,6 @@
     <dc:creator>lost-nd-xxx</dc:creator>
     <guid isPermaLink="false">lost-nd-xxx/LilyNovelPlayer</guid>
     <pubDate>Fri, 01 Jan 2027 06:50:00 +0900</pubDate>
-</item>
-<item>
-    <title>YASSP</title>
-    <link>https://github.com/cronfox/YASSP</link>
-    <description>Yet Another SakuraScript Player, written in Zig, Still Beta.</description>
-    <category>baseware</category>
-    <dc:creator>cronfox</dc:creator>
-    <guid isPermaLink="false">cronfox/YASSP</guid>
-    <pubDate>Fri, 01 Jan 2027 01:16:45 +0900</pubDate>
 </item>
 <item>
     <title>ato5fun</title>
@@ -472,15 +481,6 @@
     <dc:creator>nanaisisi</dc:creator>
     <guid isPermaLink="false">nanaisisi/nanai-android-mascot</guid>
     <pubDate>Wed, 30 Dec 2026 02:27:59 +0900</pubDate>
-</item>
-<item>
-    <title>pasta</title>
-    <link>https://github.com/ekicyou/pasta</link>
-    <description>Memories of pasta twine together—now and then a knot, yet always a delight.</description>
-    <category>shiori</category>
-    <dc:creator>ekicyou</dc:creator>
-    <guid isPermaLink="false">ekicyou/pasta</guid>
-    <pubDate>Tue, 29 Dec 2026 19:17:07 +0900</pubDate>
 </item>
 <item>
     <title>ukadoc-ssp</title>
@@ -1254,7 +1254,7 @@
     <category>ghost</category>
     <dc:creator>Taromati2</dc:creator>
     <guid isPermaLink="false">Taromati2/Taromati2</guid>
-    <pubDate>Tue, 01 Dec 2026 22:30:56 +0900</pubDate>
+    <pubDate>Fri, 01 Jan 2027 13:53:42 +0900</pubDate>
 </item>
 <item>
     <title>kagari_as_plugin</title>
