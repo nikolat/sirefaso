@@ -6,13 +6,40 @@
 <description>GitHubで公開されている伺か関連アプリの更新情報を一覧表示する</description>
 <atom:link href="https://nikolat.github.io/sirefaso/rss2.xml" rel="self" type="application/rss+xml" />
 <item>
+    <title>satori-docs</title>
+    <link>https://github.com/ukatech/satori-docs</link>
+    <description>里々仕様書</description>
+    <category>spec</category>
+    <dc:creator>ukatech</dc:creator>
+    <guid isPermaLink="false">ukatech/satori-docs</guid>
+    <pubDate>Sat, 02 Jan 2027 05:54:52 +0900</pubDate>
+</item>
+<item>
+    <title>satoriya-shiori</title>
+    <link>https://github.com/ukatech/satoriya-shiori</link>
+    <description>Yet Another SATORI</description>
+    <category>shiori</category>
+    <dc:creator>ukatech</dc:creator>
+    <guid isPermaLink="false">ukatech/satoriya-shiori</guid>
+    <pubDate>Sat, 02 Jan 2027 05:54:50 +0900</pubDate>
+</item>
+<item>
+    <title>yaya-shiori</title>
+    <link>https://github.com/YAYA-shiori/yaya-shiori</link>
+    <description>Yet Another AYA</description>
+    <category>shiori</category>
+    <dc:creator>YAYA-shiori</dc:creator>
+    <guid isPermaLink="false">YAYA-shiori/yaya-shiori</guid>
+    <pubDate>Sat, 02 Jan 2027 05:43:35 +0900</pubDate>
+</item>
+<item>
     <title>areka</title>
     <link>https://github.com/ekicyou/areka</link>
     <description>That the one?</description>
     <category>baseware</category>
     <dc:creator>ekicyou</dc:creator>
     <guid isPermaLink="false">ekicyou/areka</guid>
-    <pubDate>Fri, 01 Jan 2027 23:14:35 +0900</pubDate>
+    <pubDate>Sat, 02 Jan 2027 09:46:45 +0900</pubDate>
 </item>
 <item>
     <title>circular_gravity_of_komiyama</title>
@@ -564,15 +591,6 @@
     <pubDate>Thu, 24 Dec 2026 23:16:09 +0900</pubDate>
 </item>
 <item>
-    <title>yaya-shiori</title>
-    <link>https://github.com/YAYA-shiori/yaya-shiori</link>
-    <description>Yet Another AYA</description>
-    <category>shiori</category>
-    <dc:creator>YAYA-shiori</dc:creator>
-    <guid isPermaLink="false">YAYA-shiori/yaya-shiori</guid>
-    <pubDate>Sat, 19 Dec 2026 09:51:35 +0900</pubDate>
-</item>
-<item>
     <title>yaya-docs</title>
     <link>https://github.com/YAYA-shiori/yaya-docs</link>
     <description>Markdown形式のYAYAドキュメント（現在こちらが最新）</description>
@@ -616,15 +634,6 @@
     <dc:creator>ukatech</dc:creator>
     <guid isPermaLink="false">ukatech/kawari-docs</guid>
     <pubDate>Sun, 13 Dec 2026 10:49:42 +0900</pubDate>
-</item>
-<item>
-    <title>satori-docs</title>
-    <link>https://github.com/ukatech/satori-docs</link>
-    <description>里々仕様書</description>
-    <category>spec</category>
-    <dc:creator>ukatech</dc:creator>
-    <guid isPermaLink="false">ukatech/satori-docs</guid>
-    <pubDate>Sun, 13 Dec 2026 10:49:37 +0900</pubDate>
 </item>
 <item>
     <title>ssp-i18n</title>
@@ -697,15 +706,6 @@
     <dc:creator>ukagaka-irono</dc:creator>
     <guid isPermaLink="false">ukagaka-irono/pono-droid</guid>
     <pubDate>Fri, 20 Nov 2026 20:31:28 +0900</pubDate>
-</item>
-<item>
-    <title>satoriya-shiori</title>
-    <link>https://github.com/ukatech/satoriya-shiori</link>
-    <description>Yet Another SATORI</description>
-    <category>shiori</category>
-    <dc:creator>ukatech</dc:creator>
-    <guid isPermaLink="false">ukatech/satoriya-shiori</guid>
-    <pubDate>Tue, 17 Nov 2026 10:58:55 +0900</pubDate>
 </item>
 <item>
     <title>sakura-restore</title>
