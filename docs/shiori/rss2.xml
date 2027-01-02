@@ -6,6 +6,15 @@
 <description>GitHubで公開されている伺か関連アプリの更新情報を一覧表示する</description>
 <atom:link href="https://nikolat.github.io/sirefaso/shiori/rss2.xml" rel="self" type="application/rss+xml" />
 <item>
+    <title>pasta</title>
+    <link>https://github.com/ekicyou/pasta</link>
+    <description>Memories of pasta twine together—now and then a knot, yet always a delight.</description>
+    <category>shiori</category>
+    <dc:creator>ekicyou</dc:creator>
+    <guid isPermaLink="false">ekicyou/pasta</guid>
+    <pubDate>Sat, 02 Jan 2027 21:53:35 +0900</pubDate>
+</item>
+<item>
     <title>satoriya-shiori</title>
     <link>https://github.com/ukatech/satoriya-shiori</link>
     <description>Yet Another SATORI</description>
@@ -22,15 +31,6 @@
     <dc:creator>YAYA-shiori</dc:creator>
     <guid isPermaLink="false">YAYA-shiori/yaya-shiori</guid>
     <pubDate>Sat, 02 Jan 2027 05:43:35 +0900</pubDate>
-</item>
-<item>
-    <title>pasta</title>
-    <link>https://github.com/ekicyou/pasta</link>
-    <description>Memories of pasta twine together—now and then a knot, yet always a delight.</description>
-    <category>shiori</category>
-    <dc:creator>ekicyou</dc:creator>
-    <guid isPermaLink="false">ekicyou/pasta</guid>
-    <pubDate>Fri, 01 Jan 2027 12:20:09 +0900</pubDate>
 </item>
 <item>
     <title>quickshiori</title>

@@ -6,6 +6,28 @@
     "description": "GitHubで公開されている伺か関連アプリの更新情報を一覧表示する",
     "items": [
         {
+            "id": "ekicyou/pasta",
+            "url": "https://github.com/ekicyou/pasta",
+            "title": "pasta",
+            "content_text": "",
+            "summary": "Memories of pasta twine together—now and then a knot, yet always a delight.",
+            "date_published": "2025-12-16T00:30:22Z",
+            "date_modified": "2027-01-02T12:53:35Z",
+            "authors": [
+                {
+                    "name": "ekicyou",
+                    "url": "https://github.com/ekicyou",
+                    "avatar": "https://avatars.githubusercontent.com/u/2337830?v=4"
+                }
+            ],
+            "tags": [
+                "pasta",
+                "sirefaso",
+                "ukagaka",
+                "ukagaka-shiori"
+            ]
+        },
+        {
             "id": "ukatech/satoriya-shiori",
             "url": "https://github.com/ukatech/satoriya-shiori",
             "title": "satoriya-shiori",
@@ -42,28 +64,6 @@
                 }
             ],
             "tags": [
-                "sirefaso",
-                "ukagaka",
-                "ukagaka-shiori"
-            ]
-        },
-        {
-            "id": "ekicyou/pasta",
-            "url": "https://github.com/ekicyou/pasta",
-            "title": "pasta",
-            "content_text": "",
-            "summary": "Memories of pasta twine together—now and then a knot, yet always a delight.",
-            "date_published": "2025-12-16T00:30:22Z",
-            "date_modified": "2027-01-01T03:20:09Z",
-            "authors": [
-                {
-                    "name": "ekicyou",
-                    "url": "https://github.com/ekicyou",
-                    "avatar": "https://avatars.githubusercontent.com/u/2337830?v=4"
-                }
-            ],
-            "tags": [
-                "pasta",
                 "sirefaso",
                 "ukagaka",
                 "ukagaka-shiori"

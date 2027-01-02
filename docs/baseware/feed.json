@@ -6,34 +6,13 @@
     "description": "GitHubで公開されている伺か関連アプリの更新情報を一覧表示する",
     "items": [
         {
-            "id": "cronfox/YASSP",
-            "url": "https://github.com/cronfox/YASSP",
-            "title": "YASSP",
-            "content_text": "",
-            "summary": "Yet Another SakuraScript Player, written in Zig, Still Beta.",
-            "date_published": "2026-10-26T14:59:51Z",
-            "date_modified": "2027-01-02T06:19:52Z",
-            "authors": [
-                {
-                    "name": "cronfox",
-                    "url": "https://github.com/cronfox",
-                    "avatar": "https://avatars.githubusercontent.com/u/86996742?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
-                "ukagaka",
-                "ukagaka-baseware"
-            ]
-        },
-        {
             "id": "ekicyou/areka",
             "url": "https://github.com/ekicyou/areka",
             "title": "areka",
             "content_text": "",
             "summary": "That the one?",
             "date_published": "2026-02-14T01:23:18Z",
-            "date_modified": "2027-01-02T04:09:25Z",
+            "date_modified": "2027-01-02T12:54:46Z",
             "authors": [
                 {
                     "name": "ekicyou",
@@ -45,26 +24,6 @@
                 "areka",
                 "sirefaso",
                 "ukagaka",
-                "ukagaka-baseware"
-            ]
-        },
-        {
-            "id": "nanaisisi/nanai-android-mascot",
-            "url": "https://github.com/nanaisisi/nanai-android-mascot",
-            "title": "nanai-android-mascot",
-            "content_text": "",
-            "summary": "Ukagaka / SSP-compatible desktop mascot baseware for Windows and Android built with Rust, Tauri v2, and WebAssembly",
-            "date_published": "2025-04-20T10:52:18Z",
-            "date_modified": "2026-12-29T17:27:59Z",
-            "authors": [
-                {
-                    "name": "nanaisisi",
-                    "url": "https://github.com/nanaisisi",
-                    "avatar": "https://avatars.githubusercontent.com/u/131863615?v=4"
-                }
-            ],
-            "tags": [
-                "sirefaso",
                 "ukagaka-baseware"
             ]
         },
@@ -91,13 +50,54 @@
             ]
         },
         {
+            "id": "cronfox/YASSP",
+            "url": "https://github.com/cronfox/YASSP",
+            "title": "YASSP",
+            "content_text": "",
+            "summary": "Yet Another SakuraScript Player, written in Zig, Still Beta.",
+            "date_published": "2026-10-26T14:59:51Z",
+            "date_modified": "2027-01-02T06:19:52Z",
+            "authors": [
+                {
+                    "name": "cronfox",
+                    "url": "https://github.com/cronfox",
+                    "avatar": "https://avatars.githubusercontent.com/u/86996742?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "ukagaka",
+                "ukagaka-baseware"
+            ]
+        },
+        {
+            "id": "nanaisisi/nanai-android-mascot",
+            "url": "https://github.com/nanaisisi/nanai-android-mascot",
+            "title": "nanai-android-mascot",
+            "content_text": "",
+            "summary": "Ukagaka / SSP-compatible desktop mascot baseware for Windows and Android built with Rust, Tauri v2, and WebAssembly",
+            "date_published": "2025-04-20T10:52:18Z",
+            "date_modified": "2026-12-29T17:27:59Z",
+            "authors": [
+                {
+                    "name": "nanaisisi",
+                    "url": "https://github.com/nanaisisi",
+                    "avatar": "https://avatars.githubusercontent.com/u/131863615?v=4"
+                }
+            ],
+            "tags": [
+                "sirefaso",
+                "ukagaka-baseware"
+            ]
+        },
+        {
             "id": "opera7133/Utatane",
             "url": "https://github.com/opera7133/Utatane",
             "title": "Utatane",
             "content_text": "",
             "summary": "macOS向け伺か互換ベースウェア / Ukagaka-compatible base software for macOS",
             "date_published": "2026-08-19T08:44:20Z",
-            "date_modified": "2026-12-24T14:16:09Z",
+            "date_modified": "2027-01-02T14:46:58Z",
             "authors": [
                 {
                     "name": "opera7133",
